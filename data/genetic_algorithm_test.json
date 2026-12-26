@@ -1,0 +1,2806 @@
+{
+    "algorithm": "Genetic Algorithm",
+    "configuration": {
+        "population_size": 20,
+        "generations": 40,
+        "crossover_rate": 0.8,
+        "mutation_rate": 0.2,
+        "tournament_size": 3,
+        "elite_count": 2,
+        "mutation_range": 5,
+        "random_seed": 42
+    },
+    "results": [
+        {
+            "scenario": {
+                "name": "Balanced Traffic",
+                "ns_demand": 30,
+                "ew_demand": 30
+            },
+            "ga_result": {
+                "algorithm": "Genetic Algorithm",
+                "north_south_demand": 30,
+                "east_west_demand": 30,
+                "random_seed": 42,
+                "population_size": 20,
+                "generations": 40,
+                "best_chromosome": [
+                    40,
+                    40
+                ],
+                "best_cost": 0.02656141975308643,
+                "best_fitness": 0.9741258348093044,
+                "convergence_generation": 0,
+                "unique_fitness_evaluations": 32,
+                "fitness_cache_hits": 3830,
+                "estimated_performance": {
+                    "chromosome": [
+                        40,
+                        40
+                    ],
+                    "north_south_green": 40,
+                    "east_west_green": 40,
+                    "north_south_demand": 30,
+                    "east_west_demand": 30,
+                    "simulation_cycles": 10,
+                    "simulation_duration": 900,
+                    "total_vehicle_arrivals": 600,
+                    "north_south_served": 283.33,
+                    "east_west_served": 298.33,
+                    "total_vehicles_served": 581.67,
+                    "north_south_remaining_queue": 16.67,
+                    "east_west_remaining_queue": 1.67,
+                    "total_remaining_queue": 18.33,
+                    "north_south_max_queue": 16.67,
+                    "east_west_max_queue": 16.67,
+                    "maximum_total_queue": 18.33,
+                    "total_waiting_vehicle_seconds": 12186.33,
+                    "average_waiting_seconds": 20.31,
+                    "throughput_percentage": 96.94,
+                    "normalized_waiting": 0.02256728,
+                    "normalized_queue": 0.03055556,
+                    "unserved_fraction": 0.03055556,
+                    "cost": 0.02656141975308643,
+                    "fitness": 0.9741258348093044,
+                    "constraints_passed": true
+                },
+                "signal_plan": {
+                    "controller": "Genetic Algorithm Controller",
+                    "cycle_time": 90,
+                    "north_south_green": 40,
+                    "east_west_green": 40,
+                    "yellow_time": 3,
+                    "all_red_time": 2,
+                    "north_south_green_percentage": 44.44,
+                    "east_west_green_percentage": 44.44,
+                    "constraints_passed": true,
+                    "phases": [
+                        {
+                            "phase": 1,
+                            "north_south": "Green",
+                            "east_west": "Red",
+                            "duration": 40
+                        },
+                        {
+                            "phase": 2,
+                            "north_south": "Yellow",
+                            "east_west": "Red",
+                            "duration": 3
+                        },
+                        {
+                            "phase": 3,
+                            "north_south": "Red",
+                            "east_west": "Red",
+                            "duration": 2
+                        },
+                        {
+                            "phase": 4,
+                            "north_south": "Red",
+                            "east_west": "Green",
+                            "duration": 40
+                        },
+                        {
+                            "phase": 5,
+                            "north_south": "Red",
+                            "east_west": "Yellow",
+                            "duration": 3
+                        },
+                        {
+                            "phase": 6,
+                            "north_south": "Red",
+                            "east_west": "Red",
+                            "duration": 2
+                        }
+                    ]
+                },
+                "generation_history": [
+                    {
+                        "generation": 0,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.02656141975308643,
+                        "best_fitness": 0.9741258348093044,
+                        "average_cost": 0.10548094135802406,
+                        "unique_individuals": 16
+                    },
+                    {
+                        "generation": 1,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.02656141975308643,
+                        "best_fitness": 0.9741258348093044,
+                        "average_cost": 0.05085819444444441,
+                        "unique_individuals": 14
+                    },
+                    {
+                        "generation": 2,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.02656141975308643,
+                        "best_fitness": 0.9741258348093044,
+                        "average_cost": 0.028189104938271592,
+                        "unique_individuals": 11
+                    },
+                    {
+                        "generation": 3,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.02656141975308643,
+                        "best_fitness": 0.9741258348093044,
+                        "average_cost": 0.026800910493827167,
+                        "unique_individuals": 7
+                    },
+                    {
+                        "generation": 4,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.02656141975308643,
+                        "best_fitness": 0.9741258348093044,
+                        "average_cost": 0.02662634259259261,
+                        "unique_individuals": 5
+                    },
+                    {
+                        "generation": 5,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.02656141975308643,
+                        "best_fitness": 0.9741258348093044,
+                        "average_cost": 0.026777407407407416,
+                        "unique_individuals": 7
+                    },
+                    {
+                        "generation": 6,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.02656141975308643,
+                        "best_fitness": 0.9741258348093044,
+                        "average_cost": 0.026628657407407424,
+                        "unique_individuals": 5
+                    },
+                    {
+                        "generation": 7,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.02656141975308643,
+                        "best_fitness": 0.9741258348093044,
+                        "average_cost": 0.026705617283950635,
+                        "unique_individuals": 4
+                    },
+                    {
+                        "generation": 8,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.02656141975308643,
+                        "best_fitness": 0.9741258348093044,
+                        "average_cost": 0.02665626543209878,
+                        "unique_individuals": 3
+                    },
+                    {
+                        "generation": 9,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.02656141975308643,
+                        "best_fitness": 0.9741258348093044,
+                        "average_cost": 0.026639567901234583,
+                        "unique_individuals": 4
+                    },
+                    {
+                        "generation": 10,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.02656141975308643,
+                        "best_fitness": 0.9741258348093044,
+                        "average_cost": 0.026582376543209895,
+                        "unique_individuals": 2
+                    },
+                    {
+                        "generation": 11,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.02656141975308643,
+                        "best_fitness": 0.9741258348093044,
+                        "average_cost": 0.02657722222222224,
+                        "unique_individuals": 2
+                    },
+                    {
+                        "generation": 12,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.02656141975308643,
+                        "best_fitness": 0.9741258348093044,
+                        "average_cost": 0.02661114197530866,
+                        "unique_individuals": 5
+                    },
+                    {
+                        "generation": 13,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.02656141975308643,
+                        "best_fitness": 0.9741258348093044,
+                        "average_cost": 0.02670475308641977,
+                        "unique_individuals": 4
+                    },
+                    {
+                        "generation": 14,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.02656141975308643,
+                        "best_fitness": 0.9741258348093044,
+                        "average_cost": 0.026651111111111125,
+                        "unique_individuals": 3
+                    },
+                    {
+                        "generation": 15,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.02656141975308643,
+                        "best_fitness": 0.9741258348093044,
+                        "average_cost": 0.02668996913580248,
+                        "unique_individuals": 6
+                    },
+                    {
+                        "generation": 16,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.02656141975308643,
+                        "best_fitness": 0.9741258348093044,
+                        "average_cost": 0.02660538580246915,
+                        "unique_individuals": 3
+                    },
+                    {
+                        "generation": 17,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.02656141975308643,
+                        "best_fitness": 0.9741258348093044,
+                        "average_cost": 0.02662086419753088,
+                        "unique_individuals": 5
+                    },
+                    {
+                        "generation": 18,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.02656141975308643,
+                        "best_fitness": 0.9741258348093044,
+                        "average_cost": 0.026704691358024713,
+                        "unique_individuals": 4
+                    },
+                    {
+                        "generation": 19,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.02656141975308643,
+                        "best_fitness": 0.9741258348093044,
+                        "average_cost": 0.026575339506172857,
+                        "unique_individuals": 2
+                    },
+                    {
+                        "generation": 20,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.02656141975308643,
+                        "best_fitness": 0.9741258348093044,
+                        "average_cost": 0.02673645061728397,
+                        "unique_individuals": 4
+                    },
+                    {
+                        "generation": 21,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.02656141975308643,
+                        "best_fitness": 0.9741258348093044,
+                        "average_cost": 0.0265981327160494,
+                        "unique_individuals": 4
+                    },
+                    {
+                        "generation": 22,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.02656141975308643,
+                        "best_fitness": 0.9741258348093044,
+                        "average_cost": 0.02656141975308644,
+                        "unique_individuals": 1
+                    },
+                    {
+                        "generation": 23,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.02656141975308643,
+                        "best_fitness": 0.9741258348093044,
+                        "average_cost": 0.026589367283950636,
+                        "unique_individuals": 3
+                    },
+                    {
+                        "generation": 24,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.02656141975308643,
+                        "best_fitness": 0.9741258348093044,
+                        "average_cost": 0.026739567901234586,
+                        "unique_individuals": 5
+                    },
+                    {
+                        "generation": 25,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.02656141975308643,
+                        "best_fitness": 0.9741258348093044,
+                        "average_cost": 0.026610216049382733,
+                        "unique_individuals": 3
+                    },
+                    {
+                        "generation": 26,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.02656141975308643,
+                        "best_fitness": 0.9741258348093044,
+                        "average_cost": 0.02659302469135804,
+                        "unique_individuals": 2
+                    },
+                    {
+                        "generation": 27,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.02656141975308643,
+                        "best_fitness": 0.9741258348093044,
+                        "average_cost": 0.026772901234567915,
+                        "unique_individuals": 7
+                    },
+                    {
+                        "generation": 28,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.02656141975308643,
+                        "best_fitness": 0.9741258348093044,
+                        "average_cost": 0.026589367283950636,
+                        "unique_individuals": 3
+                    },
+                    {
+                        "generation": 29,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.02656141975308643,
+                        "best_fitness": 0.9741258348093044,
+                        "average_cost": 0.02666347222222224,
+                        "unique_individuals": 3
+                    },
+                    {
+                        "generation": 30,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.02656141975308643,
+                        "best_fitness": 0.9741258348093044,
+                        "average_cost": 0.02662807098765434,
+                        "unique_individuals": 4
+                    },
+                    {
+                        "generation": 31,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.02656141975308643,
+                        "best_fitness": 0.9741258348093044,
+                        "average_cost": 0.026582978395061747,
+                        "unique_individuals": 4
+                    },
+                    {
+                        "generation": 32,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.02656141975308643,
+                        "best_fitness": 0.9741258348093044,
+                        "average_cost": 0.026686589506172854,
+                        "unique_individuals": 6
+                    },
+                    {
+                        "generation": 33,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.02656141975308643,
+                        "best_fitness": 0.9741258348093044,
+                        "average_cost": 0.02667557098765434,
+                        "unique_individuals": 3
+                    },
+                    {
+                        "generation": 34,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.02656141975308643,
+                        "best_fitness": 0.9741258348093044,
+                        "average_cost": 0.02674166666666668,
+                        "unique_individuals": 4
+                    },
+                    {
+                        "generation": 35,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.02656141975308643,
+                        "best_fitness": 0.9741258348093044,
+                        "average_cost": 0.02660689814814816,
+                        "unique_individuals": 4
+                    },
+                    {
+                        "generation": 36,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.02656141975308643,
+                        "best_fitness": 0.9741258348093044,
+                        "average_cost": 0.02656141975308644,
+                        "unique_individuals": 1
+                    },
+                    {
+                        "generation": 37,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.02656141975308643,
+                        "best_fitness": 0.9741258348093044,
+                        "average_cost": 0.026622901234567918,
+                        "unique_individuals": 3
+                    },
+                    {
+                        "generation": 38,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.02656141975308643,
+                        "best_fitness": 0.9741258348093044,
+                        "average_cost": 0.026657839506172853,
+                        "unique_individuals": 5
+                    },
+                    {
+                        "generation": 39,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.02656141975308643,
+                        "best_fitness": 0.9741258348093044,
+                        "average_cost": 0.02664714506172841,
+                        "unique_individuals": 5
+                    },
+                    {
+                        "generation": 40,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.02656141975308643,
+                        "best_fitness": 0.9741258348093044,
+                        "average_cost": 0.02656141975308644,
+                        "unique_individuals": 1
+                    }
+                ],
+                "constraints_passed": true
+            }
+        },
+        {
+            "scenario": {
+                "name": "Heavy North-South Traffic",
+                "ns_demand": 55,
+                "ew_demand": 15
+            },
+            "ga_result": {
+                "algorithm": "Genetic Algorithm",
+                "north_south_demand": 55,
+                "east_west_demand": 15,
+                "random_seed": 42,
+                "population_size": 20,
+                "generations": 40,
+                "best_chromosome": [
+                    65,
+                    15
+                ],
+                "best_cost": 0.019582231040564366,
+                "best_fitness": 0.9807938678760817,
+                "convergence_generation": 2,
+                "unique_fitness_evaluations": 33,
+                "fitness_cache_hits": 3829,
+                "estimated_performance": {
+                    "chromosome": [
+                        65,
+                        15
+                    ],
+                    "north_south_green": 65,
+                    "east_west_green": 15,
+                    "north_south_demand": 55,
+                    "east_west_demand": 15,
+                    "simulation_cycles": 10,
+                    "simulation_duration": 900,
+                    "total_vehicle_arrivals": 700,
+                    "north_south_served": 534.72,
+                    "east_west_served": 149.17,
+                    "total_vehicles_served": 683.89,
+                    "north_south_remaining_queue": 15.28,
+                    "east_west_remaining_queue": 0.83,
+                    "total_remaining_queue": 16.11,
+                    "north_south_max_queue": 15.28,
+                    "east_west_max_queue": 12.5,
+                    "maximum_total_queue": 16.11,
+                    "total_waiting_vehicle_seconds": 10173.61,
+                    "average_waiting_seconds": 14.53,
+                    "throughput_percentage": 97.7,
+                    "normalized_waiting": 0.01614859,
+                    "normalized_queue": 0.02301587,
+                    "unserved_fraction": 0.02301587,
+                    "cost": 0.019582231040564366,
+                    "fitness": 0.9807938678760817,
+                    "constraints_passed": true
+                },
+                "signal_plan": {
+                    "controller": "Genetic Algorithm Controller",
+                    "cycle_time": 90,
+                    "north_south_green": 65,
+                    "east_west_green": 15,
+                    "yellow_time": 3,
+                    "all_red_time": 2,
+                    "north_south_green_percentage": 72.22,
+                    "east_west_green_percentage": 16.67,
+                    "constraints_passed": true,
+                    "phases": [
+                        {
+                            "phase": 1,
+                            "north_south": "Green",
+                            "east_west": "Red",
+                            "duration": 65
+                        },
+                        {
+                            "phase": 2,
+                            "north_south": "Yellow",
+                            "east_west": "Red",
+                            "duration": 3
+                        },
+                        {
+                            "phase": 3,
+                            "north_south": "Red",
+                            "east_west": "Red",
+                            "duration": 2
+                        },
+                        {
+                            "phase": 4,
+                            "north_south": "Red",
+                            "east_west": "Green",
+                            "duration": 15
+                        },
+                        {
+                            "phase": 5,
+                            "north_south": "Red",
+                            "east_west": "Yellow",
+                            "duration": 3
+                        },
+                        {
+                            "phase": 6,
+                            "north_south": "Red",
+                            "east_west": "Red",
+                            "duration": 2
+                        }
+                    ]
+                },
+                "generation_history": [
+                    {
+                        "generation": 0,
+                        "best_chromosome": [
+                            62,
+                            18
+                        ],
+                        "best_cost": 0.021476278659611988,
+                        "best_fitness": 0.9789752546306869,
+                        "average_cost": 0.24001312830687774,
+                        "unique_individuals": 16
+                    },
+                    {
+                        "generation": 1,
+                        "best_chromosome": [
+                            62,
+                            18
+                        ],
+                        "best_cost": 0.021476278659611988,
+                        "best_fitness": 0.9789752546306869,
+                        "average_cost": 0.09877581569664991,
+                        "unique_individuals": 14
+                    },
+                    {
+                        "generation": 2,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.019582231040564366,
+                        "best_fitness": 0.9807938678760817,
+                        "average_cost": 0.02713243165784838,
+                        "unique_individuals": 9
+                    },
+                    {
+                        "generation": 3,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.019582231040564366,
+                        "best_fitness": 0.9807938678760817,
+                        "average_cost": 0.021637070105820097,
+                        "unique_individuals": 7
+                    },
+                    {
+                        "generation": 4,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.019582231040564366,
+                        "best_fitness": 0.9807938678760817,
+                        "average_cost": 0.020270268959435622,
+                        "unique_individuals": 4
+                    },
+                    {
+                        "generation": 5,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.019582231040564366,
+                        "best_fitness": 0.9807938678760817,
+                        "average_cost": 0.02015117063492063,
+                        "unique_individuals": 5
+                    },
+                    {
+                        "generation": 6,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.019582231040564366,
+                        "best_fitness": 0.9807938678760817,
+                        "average_cost": 0.01976967813051146,
+                        "unique_individuals": 3
+                    },
+                    {
+                        "generation": 7,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.019582231040564366,
+                        "best_fitness": 0.9807938678760817,
+                        "average_cost": 0.01986833553791887,
+                        "unique_individuals": 3
+                    },
+                    {
+                        "generation": 8,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.019582231040564366,
+                        "best_fitness": 0.9807938678760817,
+                        "average_cost": 0.019743344356261024,
+                        "unique_individuals": 2
+                    },
+                    {
+                        "generation": 9,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.019582231040564366,
+                        "best_fitness": 0.9807938678760817,
+                        "average_cost": 0.019739429012345676,
+                        "unique_individuals": 3
+                    },
+                    {
+                        "generation": 10,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.019582231040564366,
+                        "best_fitness": 0.9807938678760817,
+                        "average_cost": 0.019582231040564373,
+                        "unique_individuals": 1
+                    },
+                    {
+                        "generation": 11,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.019582231040564366,
+                        "best_fitness": 0.9807938678760817,
+                        "average_cost": 0.019582231040564373,
+                        "unique_individuals": 1
+                    },
+                    {
+                        "generation": 12,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.019582231040564366,
+                        "best_fitness": 0.9807938678760817,
+                        "average_cost": 0.019644726631393297,
+                        "unique_individuals": 2
+                    },
+                    {
+                        "generation": 13,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.019582231040564366,
+                        "best_fitness": 0.9807938678760817,
+                        "average_cost": 0.01983742063492063,
+                        "unique_individuals": 2
+                    },
+                    {
+                        "generation": 14,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.019582231040564366,
+                        "best_fitness": 0.9807938678760817,
+                        "average_cost": 0.019743344356261024,
+                        "unique_individuals": 2
+                    },
+                    {
+                        "generation": 15,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.019582231040564366,
+                        "best_fitness": 0.9807938678760817,
+                        "average_cost": 0.01974074074074074,
+                        "unique_individuals": 3
+                    },
+                    {
+                        "generation": 16,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.019582231040564366,
+                        "best_fitness": 0.9807938678760817,
+                        "average_cost": 0.019644726631393297,
+                        "unique_individuals": 2
+                    },
+                    {
+                        "generation": 17,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.019582231040564366,
+                        "best_fitness": 0.9807938678760817,
+                        "average_cost": 0.019644726631393297,
+                        "unique_individuals": 2
+                    },
+                    {
+                        "generation": 18,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.019582231040564366,
+                        "best_fitness": 0.9807938678760817,
+                        "average_cost": 0.01987093915343915,
+                        "unique_individuals": 3
+                    },
+                    {
+                        "generation": 19,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.019582231040564366,
+                        "best_fitness": 0.9807938678760817,
+                        "average_cost": 0.01961314594356261,
+                        "unique_individuals": 2
+                    },
+                    {
+                        "generation": 20,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.019582231040564366,
+                        "best_fitness": 0.9807938678760817,
+                        "average_cost": 0.01996564153439153,
+                        "unique_individuals": 4
+                    },
+                    {
+                        "generation": 21,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.019582231040564366,
+                        "best_fitness": 0.9807938678760817,
+                        "average_cost": 0.01961314594356261,
+                        "unique_individuals": 2
+                    },
+                    {
+                        "generation": 22,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.019582231040564366,
+                        "best_fitness": 0.9807938678760817,
+                        "average_cost": 0.019582231040564373,
+                        "unique_individuals": 1
+                    },
+                    {
+                        "generation": 23,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.019582231040564366,
+                        "best_fitness": 0.9807938678760817,
+                        "average_cost": 0.019582231040564373,
+                        "unique_individuals": 1
+                    },
+                    {
+                        "generation": 24,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.019582231040564366,
+                        "best_fitness": 0.9807938678760817,
+                        "average_cost": 0.01990445767195767,
+                        "unique_individuals": 2
+                    },
+                    {
+                        "generation": 25,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.019582231040564366,
+                        "best_fitness": 0.9807938678760817,
+                        "average_cost": 0.019644060846560847,
+                        "unique_individuals": 2
+                    },
+                    {
+                        "generation": 26,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.019582231040564366,
+                        "best_fitness": 0.9807938678760817,
+                        "average_cost": 0.019582231040564373,
+                        "unique_individuals": 1
+                    },
+                    {
+                        "generation": 27,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.019582231040564366,
+                        "best_fitness": 0.9807938678760817,
+                        "average_cost": 0.019961726190476186,
+                        "unique_individuals": 4
+                    },
+                    {
+                        "generation": 28,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.019582231040564366,
+                        "best_fitness": 0.9807938678760817,
+                        "average_cost": 0.019582231040564373,
+                        "unique_individuals": 1
+                    },
+                    {
+                        "generation": 29,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.019582231040564366,
+                        "best_fitness": 0.9807938678760817,
+                        "average_cost": 0.019805839947089947,
+                        "unique_individuals": 3
+                    },
+                    {
+                        "generation": 30,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.019582231040564366,
+                        "best_fitness": 0.9807938678760817,
+                        "average_cost": 0.01970722222222222,
+                        "unique_individuals": 2
+                    },
+                    {
+                        "generation": 31,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.019582231040564366,
+                        "best_fitness": 0.9807938678760817,
+                        "average_cost": 0.019582231040564373,
+                        "unique_individuals": 1
+                    },
+                    {
+                        "generation": 32,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.019582231040564366,
+                        "best_fitness": 0.9807938678760817,
+                        "average_cost": 0.019772321428571427,
+                        "unique_individuals": 3
+                    },
+                    {
+                        "generation": 33,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.019582231040564366,
+                        "best_fitness": 0.9807938678760817,
+                        "average_cost": 0.019866338183421515,
+                        "unique_individuals": 2
+                    },
+                    {
+                        "generation": 34,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.019582231040564366,
+                        "best_fitness": 0.9807938678760817,
+                        "average_cost": 0.019932123015873014,
+                        "unique_individuals": 3
+                    },
+                    {
+                        "generation": 35,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.019582231040564366,
+                        "best_fitness": 0.9807938678760817,
+                        "average_cost": 0.019644726631393297,
+                        "unique_individuals": 2
+                    },
+                    {
+                        "generation": 36,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.019582231040564366,
+                        "best_fitness": 0.9807938678760817,
+                        "average_cost": 0.019582231040564373,
+                        "unique_individuals": 1
+                    },
+                    {
+                        "generation": 37,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.019582231040564366,
+                        "best_fitness": 0.9807938678760817,
+                        "average_cost": 0.019709825837742504,
+                        "unique_individuals": 2
+                    },
+                    {
+                        "generation": 38,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.019582231040564366,
+                        "best_fitness": 0.9807938678760817,
+                        "average_cost": 0.019709825837742504,
+                        "unique_individuals": 2
+                    },
+                    {
+                        "generation": 39,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.019582231040564366,
+                        "best_fitness": 0.9807938678760817,
+                        "average_cost": 0.019739429012345676,
+                        "unique_individuals": 3
+                    },
+                    {
+                        "generation": 40,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.019582231040564366,
+                        "best_fitness": 0.9807938678760817,
+                        "average_cost": 0.019582231040564373,
+                        "unique_individuals": 1
+                    }
+                ],
+                "constraints_passed": true
+            }
+        },
+        {
+            "scenario": {
+                "name": "Heavy East-West Traffic",
+                "ns_demand": 15,
+                "ew_demand": 55
+            },
+            "ga_result": {
+                "algorithm": "Genetic Algorithm",
+                "north_south_demand": 15,
+                "east_west_demand": 55,
+                "random_seed": 42,
+                "population_size": 20,
+                "generations": 40,
+                "best_chromosome": [
+                    15,
+                    65
+                ],
+                "best_cost": 0.01950873015873015,
+                "best_fitness": 0.9808645776327066,
+                "convergence_generation": 2,
+                "unique_fitness_evaluations": 21,
+                "fitness_cache_hits": 3841,
+                "estimated_performance": {
+                    "chromosome": [
+                        15,
+                        65
+                    ],
+                    "north_south_green": 15,
+                    "east_west_green": 65,
+                    "north_south_demand": 15,
+                    "east_west_demand": 55,
+                    "simulation_cycles": 10,
+                    "simulation_duration": 900,
+                    "total_vehicle_arrivals": 700,
+                    "north_south_served": 137.5,
+                    "east_west_served": 546.94,
+                    "total_vehicles_served": 684.44,
+                    "north_south_remaining_queue": 12.5,
+                    "east_west_remaining_queue": 3.06,
+                    "total_remaining_queue": 15.56,
+                    "north_south_max_queue": 12.5,
+                    "east_west_max_queue": 15.28,
+                    "maximum_total_queue": 16.11,
+                    "total_waiting_vehicle_seconds": 10281.0,
+                    "average_waiting_seconds": 14.69,
+                    "throughput_percentage": 97.78,
+                    "normalized_waiting": 0.01631905,
+                    "normalized_queue": 0.02301587,
+                    "unserved_fraction": 0.02222222,
+                    "cost": 0.01950873015873015,
+                    "fitness": 0.9808645776327066,
+                    "constraints_passed": true
+                },
+                "signal_plan": {
+                    "controller": "Genetic Algorithm Controller",
+                    "cycle_time": 90,
+                    "north_south_green": 15,
+                    "east_west_green": 65,
+                    "yellow_time": 3,
+                    "all_red_time": 2,
+                    "north_south_green_percentage": 16.67,
+                    "east_west_green_percentage": 72.22,
+                    "constraints_passed": true,
+                    "phases": [
+                        {
+                            "phase": 1,
+                            "north_south": "Green",
+                            "east_west": "Red",
+                            "duration": 15
+                        },
+                        {
+                            "phase": 2,
+                            "north_south": "Yellow",
+                            "east_west": "Red",
+                            "duration": 3
+                        },
+                        {
+                            "phase": 3,
+                            "north_south": "Red",
+                            "east_west": "Red",
+                            "duration": 2
+                        },
+                        {
+                            "phase": 4,
+                            "north_south": "Red",
+                            "east_west": "Green",
+                            "duration": 65
+                        },
+                        {
+                            "phase": 5,
+                            "north_south": "Red",
+                            "east_west": "Yellow",
+                            "duration": 3
+                        },
+                        {
+                            "phase": 6,
+                            "north_south": "Red",
+                            "east_west": "Red",
+                            "duration": 2
+                        }
+                    ]
+                },
+                "generation_history": [
+                    {
+                        "generation": 0,
+                        "best_chromosome": [
+                            16,
+                            64
+                        ],
+                        "best_cost": 0.01991878306878306,
+                        "best_fitness": 0.9804702262577708,
+                        "average_cost": 0.14890536596119916,
+                        "unique_individuals": 16
+                    },
+                    {
+                        "generation": 1,
+                        "best_chromosome": [
+                            16,
+                            64
+                        ],
+                        "best_cost": 0.01991878306878306,
+                        "best_fitness": 0.9804702262577708,
+                        "average_cost": 0.02748820326278666,
+                        "unique_individuals": 10
+                    },
+                    {
+                        "generation": 2,
+                        "best_chromosome": [
+                            15,
+                            65
+                        ],
+                        "best_cost": 0.01950873015873015,
+                        "best_fitness": 0.9808645776327066,
+                        "average_cost": 0.02038622354497354,
+                        "unique_individuals": 7
+                    },
+                    {
+                        "generation": 3,
+                        "best_chromosome": [
+                            15,
+                            65
+                        ],
+                        "best_cost": 0.01950873015873015,
+                        "best_fitness": 0.9808645776327066,
+                        "average_cost": 0.020102967372134035,
+                        "unique_individuals": 6
+                    },
+                    {
+                        "generation": 4,
+                        "best_chromosome": [
+                            15,
+                            65
+                        ],
+                        "best_cost": 0.01950873015873015,
+                        "best_fitness": 0.9808645776327066,
+                        "average_cost": 0.01980477292768959,
+                        "unique_individuals": 4
+                    },
+                    {
+                        "generation": 5,
+                        "best_chromosome": [
+                            15,
+                            65
+                        ],
+                        "best_cost": 0.01950873015873015,
+                        "best_fitness": 0.9808645776327066,
+                        "average_cost": 0.01965988536155202,
+                        "unique_individuals": 3
+                    },
+                    {
+                        "generation": 6,
+                        "best_chromosome": [
+                            15,
+                            65
+                        ],
+                        "best_cost": 0.01950873015873015,
+                        "best_fitness": 0.9808645776327066,
+                        "average_cost": 0.0195292328042328,
+                        "unique_individuals": 2
+                    },
+                    {
+                        "generation": 7,
+                        "best_chromosome": [
+                            15,
+                            65
+                        ],
+                        "best_cost": 0.01950873015873015,
+                        "best_fitness": 0.9808645776327066,
+                        "average_cost": 0.019592156084656077,
+                        "unique_individuals": 2
+                    },
+                    {
+                        "generation": 8,
+                        "best_chromosome": [
+                            15,
+                            65
+                        ],
+                        "best_cost": 0.01950873015873015,
+                        "best_fitness": 0.9808645776327066,
+                        "average_cost": 0.01961817239858906,
+                        "unique_individuals": 2
+                    },
+                    {
+                        "generation": 9,
+                        "best_chromosome": [
+                            15,
+                            65
+                        ],
+                        "best_cost": 0.01950873015873015,
+                        "best_fitness": 0.9808645776327066,
+                        "average_cost": 0.019550443121693115,
+                        "unique_individuals": 2
+                    },
+                    {
+                        "generation": 10,
+                        "best_chromosome": [
+                            15,
+                            65
+                        ],
+                        "best_cost": 0.01950873015873015,
+                        "best_fitness": 0.9808645776327066,
+                        "average_cost": 0.01961817239858906,
+                        "unique_individuals": 2
+                    },
+                    {
+                        "generation": 11,
+                        "best_chromosome": [
+                            15,
+                            65
+                        ],
+                        "best_cost": 0.01950873015873015,
+                        "best_fitness": 0.9808645776327066,
+                        "average_cost": 0.019594911816578478,
+                        "unique_individuals": 2
+                    },
+                    {
+                        "generation": 12,
+                        "best_chromosome": [
+                            15,
+                            65
+                        ],
+                        "best_cost": 0.01950873015873015,
+                        "best_fitness": 0.9808645776327066,
+                        "average_cost": 0.019634530423280415,
+                        "unique_individuals": 4
+                    },
+                    {
+                        "generation": 13,
+                        "best_chromosome": [
+                            15,
+                            65
+                        ],
+                        "best_cost": 0.01950873015873015,
+                        "best_fitness": 0.9808645776327066,
+                        "average_cost": 0.019658496472663135,
+                        "unique_individuals": 3
+                    },
+                    {
+                        "generation": 14,
+                        "best_chromosome": [
+                            15,
+                            65
+                        ],
+                        "best_cost": 0.01950873015873015,
+                        "best_fitness": 0.9808645776327066,
+                        "average_cost": 0.019594911816578478,
+                        "unique_individuals": 2
+                    },
+                    {
+                        "generation": 15,
+                        "best_chromosome": [
+                            15,
+                            65
+                        ],
+                        "best_cost": 0.01950873015873015,
+                        "best_fitness": 0.9808645776327066,
+                        "average_cost": 0.019811701940035266,
+                        "unique_individuals": 4
+                    },
+                    {
+                        "generation": 16,
+                        "best_chromosome": [
+                            15,
+                            65
+                        ],
+                        "best_cost": 0.01950873015873015,
+                        "best_fitness": 0.9808645776327066,
+                        "average_cost": 0.019594911816578478,
+                        "unique_individuals": 2
+                    },
+                    {
+                        "generation": 17,
+                        "best_chromosome": [
+                            15,
+                            65
+                        ],
+                        "best_cost": 0.01950873015873015,
+                        "best_fitness": 0.9808645776327066,
+                        "average_cost": 0.019680388007054666,
+                        "unique_individuals": 4
+                    },
+                    {
+                        "generation": 18,
+                        "best_chromosome": [
+                            15,
+                            65
+                        ],
+                        "best_cost": 0.01950873015873015,
+                        "best_fitness": 0.9808645776327066,
+                        "average_cost": 0.01957231481481481,
+                        "unique_individuals": 2
+                    },
+                    {
+                        "generation": 19,
+                        "best_chromosome": [
+                            15,
+                            65
+                        ],
+                        "best_cost": 0.01950873015873015,
+                        "best_fitness": 0.9808645776327066,
+                        "average_cost": 0.019508730158730152,
+                        "unique_individuals": 1
+                    },
+                    {
+                        "generation": 20,
+                        "best_chromosome": [
+                            15,
+                            65
+                        ],
+                        "best_cost": 0.01950873015873015,
+                        "best_fitness": 0.9808645776327066,
+                        "average_cost": 0.019508730158730152,
+                        "unique_individuals": 1
+                    },
+                    {
+                        "generation": 21,
+                        "best_chromosome": [
+                            15,
+                            65
+                        ],
+                        "best_cost": 0.01950873015873015,
+                        "best_fitness": 0.9808645776327066,
+                        "average_cost": 0.01963662477954144,
+                        "unique_individuals": 3
+                    },
+                    {
+                        "generation": 22,
+                        "best_chromosome": [
+                            15,
+                            65
+                        ],
+                        "best_cost": 0.01950873015873015,
+                        "best_fitness": 0.9808645776327066,
+                        "average_cost": 0.019508730158730152,
+                        "unique_individuals": 1
+                    },
+                    {
+                        "generation": 23,
+                        "best_chromosome": [
+                            15,
+                            65
+                        ],
+                        "best_cost": 0.01950873015873015,
+                        "best_fitness": 0.9808645776327066,
+                        "average_cost": 0.01965988536155202,
+                        "unique_individuals": 3
+                    },
+                    {
+                        "generation": 24,
+                        "best_chromosome": [
+                            15,
+                            65
+                        ],
+                        "best_cost": 0.01950873015873015,
+                        "best_fitness": 0.9808645776327066,
+                        "average_cost": 0.01967899911816578,
+                        "unique_individuals": 4
+                    },
+                    {
+                        "generation": 25,
+                        "best_chromosome": [
+                            15,
+                            65
+                        ],
+                        "best_cost": 0.01950873015873015,
+                        "best_fitness": 0.9808645776327066,
+                        "average_cost": 0.01961817239858906,
+                        "unique_individuals": 2
+                    },
+                    {
+                        "generation": 26,
+                        "best_chromosome": [
+                            15,
+                            65
+                        ],
+                        "best_cost": 0.01950873015873015,
+                        "best_fitness": 0.9808645776327066,
+                        "average_cost": 0.019681093474426804,
+                        "unique_individuals": 2
+                    },
+                    {
+                        "generation": 27,
+                        "best_chromosome": [
+                            15,
+                            65
+                        ],
+                        "best_cost": 0.01950873015873015,
+                        "best_fitness": 0.9808645776327066,
+                        "average_cost": 0.019723470017636677,
+                        "unique_individuals": 4
+                    },
+                    {
+                        "generation": 28,
+                        "best_chromosome": [
+                            15,
+                            65
+                        ],
+                        "best_cost": 0.01950873015873015,
+                        "best_fitness": 0.9808645776327066,
+                        "average_cost": 0.01965988536155202,
+                        "unique_individuals": 3
+                    },
+                    {
+                        "generation": 29,
+                        "best_chromosome": [
+                            15,
+                            65
+                        ],
+                        "best_cost": 0.01950873015873015,
+                        "best_fitness": 0.9808645776327066,
+                        "average_cost": 0.019508730158730152,
+                        "unique_individuals": 1
+                    },
+                    {
+                        "generation": 30,
+                        "best_chromosome": [
+                            15,
+                            65
+                        ],
+                        "best_cost": 0.01950873015873015,
+                        "best_fitness": 0.9808645776327066,
+                        "average_cost": 0.01957094576719576,
+                        "unique_individuals": 3
+                    },
+                    {
+                        "generation": 31,
+                        "best_chromosome": [
+                            15,
+                            65
+                        ],
+                        "best_cost": 0.01950873015873015,
+                        "best_fitness": 0.9808645776327066,
+                        "average_cost": 0.019634530423280415,
+                        "unique_individuals": 4
+                    },
+                    {
+                        "generation": 32,
+                        "best_chromosome": [
+                            15,
+                            65
+                        ],
+                        "best_cost": 0.01950873015873015,
+                        "best_fitness": 0.9808645776327066,
+                        "average_cost": 0.019722762345679008,
+                        "unique_individuals": 4
+                    },
+                    {
+                        "generation": 33,
+                        "best_chromosome": [
+                            15,
+                            65
+                        ],
+                        "best_cost": 0.01950873015873015,
+                        "best_fitness": 0.9808645776327066,
+                        "average_cost": 0.019508730158730152,
+                        "unique_individuals": 1
+                    },
+                    {
+                        "generation": 34,
+                        "best_chromosome": [
+                            15,
+                            65
+                        ],
+                        "best_cost": 0.01950873015873015,
+                        "best_fitness": 0.9808645776327066,
+                        "average_cost": 0.01961817239858906,
+                        "unique_individuals": 2
+                    },
+                    {
+                        "generation": 35,
+                        "best_chromosome": [
+                            15,
+                            65
+                        ],
+                        "best_cost": 0.01950873015873015,
+                        "best_fitness": 0.9808645776327066,
+                        "average_cost": 0.019612658730158723,
+                        "unique_individuals": 3
+                    },
+                    {
+                        "generation": 36,
+                        "best_chromosome": [
+                            15,
+                            65
+                        ],
+                        "best_cost": 0.01950873015873015,
+                        "best_fitness": 0.9808645776327066,
+                        "average_cost": 0.019508730158730152,
+                        "unique_individuals": 1
+                    },
+                    {
+                        "generation": 37,
+                        "best_chromosome": [
+                            15,
+                            65
+                        ],
+                        "best_cost": 0.01950873015873015,
+                        "best_fitness": 0.9808645776327066,
+                        "average_cost": 0.0195292328042328,
+                        "unique_individuals": 2
+                    },
+                    {
+                        "generation": 38,
+                        "best_chromosome": [
+                            15,
+                            65
+                        ],
+                        "best_cost": 0.01950873015873015,
+                        "best_fitness": 0.9808645776327066,
+                        "average_cost": 0.019722100970017628,
+                        "unique_individuals": 4
+                    },
+                    {
+                        "generation": 39,
+                        "best_chromosome": [
+                            15,
+                            65
+                        ],
+                        "best_cost": 0.01950873015873015,
+                        "best_fitness": 0.9808645776327066,
+                        "average_cost": 0.01957231481481481,
+                        "unique_individuals": 2
+                    },
+                    {
+                        "generation": 40,
+                        "best_chromosome": [
+                            15,
+                            65
+                        ],
+                        "best_cost": 0.01950873015873015,
+                        "best_fitness": 0.9808645776327066,
+                        "average_cost": 0.019508730158730152,
+                        "unique_individuals": 1
+                    }
+                ],
+                "constraints_passed": true
+            }
+        },
+        {
+            "scenario": {
+                "name": "Oversaturated Traffic",
+                "ns_demand": 100,
+                "ew_demand": 30
+            },
+            "ga_result": {
+                "algorithm": "Genetic Algorithm",
+                "north_south_demand": 100,
+                "east_west_demand": 30,
+                "random_seed": 42,
+                "population_size": 20,
+                "generations": 40,
+                "best_chromosome": [
+                    65,
+                    15
+                ],
+                "best_cost": 0.287179487179486,
+                "best_fitness": 0.7768924302788852,
+                "convergence_generation": 2,
+                "unique_fitness_evaluations": 33,
+                "fitness_cache_hits": 3829,
+                "estimated_performance": {
+                    "chromosome": [
+                        65,
+                        15
+                    ],
+                    "north_south_green": 65,
+                    "east_west_green": 15,
+                    "north_south_demand": 100,
+                    "east_west_demand": 30,
+                    "simulation_cycles": 10,
+                    "simulation_duration": 900,
+                    "total_vehicle_arrivals": 1300,
+                    "north_south_served": 650.0,
+                    "east_west_served": 150.0,
+                    "total_vehicles_served": 800.0,
+                    "north_south_remaining_queue": 350.0,
+                    "east_west_remaining_queue": 150.0,
+                    "total_remaining_queue": 500.0,
+                    "north_south_max_queue": 350.0,
+                    "east_west_max_queue": 158.33,
+                    "maximum_total_queue": 500.0,
+                    "total_waiting_vehicle_seconds": 222000.0,
+                    "average_waiting_seconds": 170.77,
+                    "throughput_percentage": 61.54,
+                    "normalized_waiting": 0.18974359,
+                    "normalized_queue": 0.38461538,
+                    "unserved_fraction": 0.38461538,
+                    "cost": 0.287179487179486,
+                    "fitness": 0.7768924302788852,
+                    "constraints_passed": true
+                },
+                "signal_plan": {
+                    "controller": "Genetic Algorithm Controller",
+                    "cycle_time": 90,
+                    "north_south_green": 65,
+                    "east_west_green": 15,
+                    "yellow_time": 3,
+                    "all_red_time": 2,
+                    "north_south_green_percentage": 72.22,
+                    "east_west_green_percentage": 16.67,
+                    "constraints_passed": true,
+                    "phases": [
+                        {
+                            "phase": 1,
+                            "north_south": "Green",
+                            "east_west": "Red",
+                            "duration": 65
+                        },
+                        {
+                            "phase": 2,
+                            "north_south": "Yellow",
+                            "east_west": "Red",
+                            "duration": 3
+                        },
+                        {
+                            "phase": 3,
+                            "north_south": "Red",
+                            "east_west": "Red",
+                            "duration": 2
+                        },
+                        {
+                            "phase": 4,
+                            "north_south": "Red",
+                            "east_west": "Green",
+                            "duration": 15
+                        },
+                        {
+                            "phase": 5,
+                            "north_south": "Red",
+                            "east_west": "Yellow",
+                            "duration": 3
+                        },
+                        {
+                            "phase": 6,
+                            "north_south": "Red",
+                            "east_west": "Red",
+                            "duration": 2
+                        }
+                    ]
+                },
+                "generation_history": [
+                    {
+                        "generation": 0,
+                        "best_chromosome": [
+                            62,
+                            18
+                        ],
+                        "best_cost": 0.2872435897435869,
+                        "best_fitness": 0.7768537423435105,
+                        "average_cost": 0.38686385327634754,
+                        "unique_individuals": 16
+                    },
+                    {
+                        "generation": 1,
+                        "best_chromosome": [
+                            62,
+                            18
+                        ],
+                        "best_cost": 0.2872435897435869,
+                        "best_fitness": 0.7768537423435105,
+                        "average_cost": 0.3124985612535571,
+                        "unique_individuals": 14
+                    },
+                    {
+                        "generation": 2,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.287179487179486,
+                        "best_fitness": 0.7768924302788852,
+                        "average_cost": 0.28762985042734757,
+                        "unique_individuals": 9
+                    },
+                    {
+                        "generation": 3,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.287179487179486,
+                        "best_fitness": 0.7768924302788852,
+                        "average_cost": 0.28724786324786067,
+                        "unique_individuals": 7
+                    },
+                    {
+                        "generation": 4,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.287179487179486,
+                        "best_fitness": 0.7768924302788852,
+                        "average_cost": 0.2872029914529894,
+                        "unique_individuals": 4
+                    },
+                    {
+                        "generation": 5,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.287179487179486,
+                        "best_fitness": 0.7768924302788852,
+                        "average_cost": 0.28719871794871626,
+                        "unique_individuals": 5
+                    },
+                    {
+                        "generation": 6,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.287179487179486,
+                        "best_fitness": 0.7768924302788852,
+                        "average_cost": 0.28718589743589606,
+                        "unique_individuals": 3
+                    },
+                    {
+                        "generation": 7,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.287179487179486,
+                        "best_fitness": 0.7768924302788852,
+                        "average_cost": 0.2871891025641012,
+                        "unique_individuals": 3
+                    },
+                    {
+                        "generation": 8,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.287179487179486,
+                        "best_fitness": 0.7768924302788852,
+                        "average_cost": 0.2871848290598279,
+                        "unique_individuals": 2
+                    },
+                    {
+                        "generation": 9,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.287179487179486,
+                        "best_fitness": 0.7768924302788852,
+                        "average_cost": 0.28718482905982773,
+                        "unique_individuals": 3
+                    },
+                    {
+                        "generation": 10,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.287179487179486,
+                        "best_fitness": 0.7768924302788852,
+                        "average_cost": 0.28717948717948605,
+                        "unique_individuals": 1
+                    },
+                    {
+                        "generation": 11,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.287179487179486,
+                        "best_fitness": 0.7768924302788852,
+                        "average_cost": 0.28717948717948605,
+                        "unique_individuals": 1
+                    },
+                    {
+                        "generation": 12,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.287179487179486,
+                        "best_fitness": 0.7768924302788852,
+                        "average_cost": 0.2871816239316227,
+                        "unique_individuals": 2
+                    },
+                    {
+                        "generation": 13,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.287179487179486,
+                        "best_fitness": 0.7768924302788852,
+                        "average_cost": 0.28718803418803285,
+                        "unique_individuals": 2
+                    },
+                    {
+                        "generation": 14,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.287179487179486,
+                        "best_fitness": 0.7768924302788852,
+                        "average_cost": 0.2871848290598279,
+                        "unique_individuals": 2
+                    },
+                    {
+                        "generation": 15,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.287179487179486,
+                        "best_fitness": 0.7768924302788852,
+                        "average_cost": 0.2871848290598278,
+                        "unique_individuals": 3
+                    },
+                    {
+                        "generation": 16,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.287179487179486,
+                        "best_fitness": 0.7768924302788852,
+                        "average_cost": 0.2871816239316227,
+                        "unique_individuals": 2
+                    },
+                    {
+                        "generation": 17,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.287179487179486,
+                        "best_fitness": 0.7768924302788852,
+                        "average_cost": 0.2871816239316227,
+                        "unique_individuals": 2
+                    },
+                    {
+                        "generation": 18,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.287179487179486,
+                        "best_fitness": 0.7768924302788852,
+                        "average_cost": 0.28718910256410124,
+                        "unique_individuals": 3
+                    },
+                    {
+                        "generation": 19,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.287179487179486,
+                        "best_fitness": 0.7768924302788852,
+                        "average_cost": 0.2871805555555544,
+                        "unique_individuals": 2
+                    },
+                    {
+                        "generation": 20,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.287179487179486,
+                        "best_fitness": 0.7768924302788852,
+                        "average_cost": 0.2871923076923063,
+                        "unique_individuals": 4
+                    },
+                    {
+                        "generation": 21,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.287179487179486,
+                        "best_fitness": 0.7768924302788852,
+                        "average_cost": 0.2871805555555544,
+                        "unique_individuals": 2
+                    },
+                    {
+                        "generation": 22,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.287179487179486,
+                        "best_fitness": 0.7768924302788852,
+                        "average_cost": 0.28717948717948605,
+                        "unique_individuals": 1
+                    },
+                    {
+                        "generation": 23,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.287179487179486,
+                        "best_fitness": 0.7768924302788852,
+                        "average_cost": 0.28717948717948605,
+                        "unique_individuals": 1
+                    },
+                    {
+                        "generation": 24,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.287179487179486,
+                        "best_fitness": 0.7768924302788852,
+                        "average_cost": 0.2871901709401697,
+                        "unique_individuals": 2
+                    },
+                    {
+                        "generation": 25,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.287179487179486,
+                        "best_fitness": 0.7768924302788852,
+                        "average_cost": 0.2871816239316227,
+                        "unique_individuals": 2
+                    },
+                    {
+                        "generation": 26,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.287179487179486,
+                        "best_fitness": 0.7768924302788852,
+                        "average_cost": 0.28717948717948605,
+                        "unique_individuals": 1
+                    },
+                    {
+                        "generation": 27,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.287179487179486,
+                        "best_fitness": 0.7768924302788852,
+                        "average_cost": 0.28719230769230614,
+                        "unique_individuals": 4
+                    },
+                    {
+                        "generation": 28,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.287179487179486,
+                        "best_fitness": 0.7768924302788852,
+                        "average_cost": 0.28717948717948605,
+                        "unique_individuals": 1
+                    },
+                    {
+                        "generation": 29,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.287179487179486,
+                        "best_fitness": 0.7768924302788852,
+                        "average_cost": 0.2871869658119645,
+                        "unique_individuals": 3
+                    },
+                    {
+                        "generation": 30,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.287179487179486,
+                        "best_fitness": 0.7768924302788852,
+                        "average_cost": 0.2871837606837594,
+                        "unique_individuals": 2
+                    },
+                    {
+                        "generation": 31,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.287179487179486,
+                        "best_fitness": 0.7768924302788852,
+                        "average_cost": 0.28717948717948605,
+                        "unique_individuals": 1
+                    },
+                    {
+                        "generation": 32,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.287179487179486,
+                        "best_fitness": 0.7768924302788852,
+                        "average_cost": 0.2871858974358961,
+                        "unique_individuals": 3
+                    },
+                    {
+                        "generation": 33,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.287179487179486,
+                        "best_fitness": 0.7768924302788852,
+                        "average_cost": 0.28718910256410113,
+                        "unique_individuals": 2
+                    },
+                    {
+                        "generation": 34,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.287179487179486,
+                        "best_fitness": 0.7768924302788852,
+                        "average_cost": 0.2871912393162379,
+                        "unique_individuals": 3
+                    },
+                    {
+                        "generation": 35,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.287179487179486,
+                        "best_fitness": 0.7768924302788852,
+                        "average_cost": 0.2871816239316227,
+                        "unique_individuals": 2
+                    },
+                    {
+                        "generation": 36,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.287179487179486,
+                        "best_fitness": 0.7768924302788852,
+                        "average_cost": 0.28717948717948605,
+                        "unique_individuals": 1
+                    },
+                    {
+                        "generation": 37,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.287179487179486,
+                        "best_fitness": 0.7768924302788852,
+                        "average_cost": 0.28718376068375945,
+                        "unique_individuals": 2
+                    },
+                    {
+                        "generation": 38,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.287179487179486,
+                        "best_fitness": 0.7768924302788852,
+                        "average_cost": 0.28718376068375945,
+                        "unique_individuals": 2
+                    },
+                    {
+                        "generation": 39,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.287179487179486,
+                        "best_fitness": 0.7768924302788852,
+                        "average_cost": 0.28718482905982773,
+                        "unique_individuals": 3
+                    },
+                    {
+                        "generation": 40,
+                        "best_chromosome": [
+                            65,
+                            15
+                        ],
+                        "best_cost": 0.287179487179486,
+                        "best_fitness": 0.7768924302788852,
+                        "average_cost": 0.28717948717948605,
+                        "unique_individuals": 1
+                    }
+                ],
+                "constraints_passed": true
+            }
+        },
+        {
+            "scenario": {
+                "name": "No Traffic",
+                "ns_demand": 0,
+                "ew_demand": 0
+            },
+            "ga_result": {
+                "algorithm": "Genetic Algorithm",
+                "north_south_demand": 0,
+                "east_west_demand": 0,
+                "random_seed": 42,
+                "population_size": 20,
+                "generations": 40,
+                "best_chromosome": [
+                    40,
+                    40
+                ],
+                "best_cost": 0.0,
+                "best_fitness": 1.0,
+                "convergence_generation": 0,
+                "unique_fitness_evaluations": 31,
+                "fitness_cache_hits": 3831,
+                "estimated_performance": {
+                    "chromosome": [
+                        40,
+                        40
+                    ],
+                    "north_south_green": 40,
+                    "east_west_green": 40,
+                    "north_south_demand": 0,
+                    "east_west_demand": 0,
+                    "simulation_cycles": 10,
+                    "simulation_duration": 900,
+                    "total_vehicle_arrivals": 0,
+                    "north_south_served": 0.0,
+                    "east_west_served": 0.0,
+                    "total_vehicles_served": 0.0,
+                    "north_south_remaining_queue": 0.0,
+                    "east_west_remaining_queue": 0.0,
+                    "total_remaining_queue": 0.0,
+                    "north_south_max_queue": 0.0,
+                    "east_west_max_queue": 0.0,
+                    "maximum_total_queue": 0.0,
+                    "total_waiting_vehicle_seconds": 0.0,
+                    "average_waiting_seconds": 0.0,
+                    "throughput_percentage": null,
+                    "normalized_waiting": 0.0,
+                    "normalized_queue": 0.0,
+                    "unserved_fraction": 0.0,
+                    "cost": 0.0,
+                    "fitness": 1.0,
+                    "constraints_passed": true
+                },
+                "signal_plan": {
+                    "controller": "Genetic Algorithm Controller",
+                    "cycle_time": 90,
+                    "north_south_green": 40,
+                    "east_west_green": 40,
+                    "yellow_time": 3,
+                    "all_red_time": 2,
+                    "north_south_green_percentage": 44.44,
+                    "east_west_green_percentage": 44.44,
+                    "constraints_passed": true,
+                    "phases": [
+                        {
+                            "phase": 1,
+                            "north_south": "Green",
+                            "east_west": "Red",
+                            "duration": 40
+                        },
+                        {
+                            "phase": 2,
+                            "north_south": "Yellow",
+                            "east_west": "Red",
+                            "duration": 3
+                        },
+                        {
+                            "phase": 3,
+                            "north_south": "Red",
+                            "east_west": "Red",
+                            "duration": 2
+                        },
+                        {
+                            "phase": 4,
+                            "north_south": "Red",
+                            "east_west": "Green",
+                            "duration": 40
+                        },
+                        {
+                            "phase": 5,
+                            "north_south": "Red",
+                            "east_west": "Yellow",
+                            "duration": 3
+                        },
+                        {
+                            "phase": 6,
+                            "north_south": "Red",
+                            "east_west": "Red",
+                            "duration": 2
+                        }
+                    ]
+                },
+                "generation_history": [
+                    {
+                        "generation": 0,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.0,
+                        "best_fitness": 1.0,
+                        "average_cost": 0.0,
+                        "unique_individuals": 16
+                    },
+                    {
+                        "generation": 1,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.0,
+                        "best_fitness": 1.0,
+                        "average_cost": 0.0,
+                        "unique_individuals": 14
+                    },
+                    {
+                        "generation": 2,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.0,
+                        "best_fitness": 1.0,
+                        "average_cost": 0.0,
+                        "unique_individuals": 9
+                    },
+                    {
+                        "generation": 3,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.0,
+                        "best_fitness": 1.0,
+                        "average_cost": 0.0,
+                        "unique_individuals": 6
+                    },
+                    {
+                        "generation": 4,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.0,
+                        "best_fitness": 1.0,
+                        "average_cost": 0.0,
+                        "unique_individuals": 4
+                    },
+                    {
+                        "generation": 5,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.0,
+                        "best_fitness": 1.0,
+                        "average_cost": 0.0,
+                        "unique_individuals": 7
+                    },
+                    {
+                        "generation": 6,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.0,
+                        "best_fitness": 1.0,
+                        "average_cost": 0.0,
+                        "unique_individuals": 4
+                    },
+                    {
+                        "generation": 7,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.0,
+                        "best_fitness": 1.0,
+                        "average_cost": 0.0,
+                        "unique_individuals": 4
+                    },
+                    {
+                        "generation": 8,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.0,
+                        "best_fitness": 1.0,
+                        "average_cost": 0.0,
+                        "unique_individuals": 3
+                    },
+                    {
+                        "generation": 9,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.0,
+                        "best_fitness": 1.0,
+                        "average_cost": 0.0,
+                        "unique_individuals": 4
+                    },
+                    {
+                        "generation": 10,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.0,
+                        "best_fitness": 1.0,
+                        "average_cost": 0.0,
+                        "unique_individuals": 2
+                    },
+                    {
+                        "generation": 11,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.0,
+                        "best_fitness": 1.0,
+                        "average_cost": 0.0,
+                        "unique_individuals": 2
+                    },
+                    {
+                        "generation": 12,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.0,
+                        "best_fitness": 1.0,
+                        "average_cost": 0.0,
+                        "unique_individuals": 5
+                    },
+                    {
+                        "generation": 13,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.0,
+                        "best_fitness": 1.0,
+                        "average_cost": 0.0,
+                        "unique_individuals": 4
+                    },
+                    {
+                        "generation": 14,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.0,
+                        "best_fitness": 1.0,
+                        "average_cost": 0.0,
+                        "unique_individuals": 3
+                    },
+                    {
+                        "generation": 15,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.0,
+                        "best_fitness": 1.0,
+                        "average_cost": 0.0,
+                        "unique_individuals": 6
+                    },
+                    {
+                        "generation": 16,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.0,
+                        "best_fitness": 1.0,
+                        "average_cost": 0.0,
+                        "unique_individuals": 3
+                    },
+                    {
+                        "generation": 17,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.0,
+                        "best_fitness": 1.0,
+                        "average_cost": 0.0,
+                        "unique_individuals": 5
+                    },
+                    {
+                        "generation": 18,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.0,
+                        "best_fitness": 1.0,
+                        "average_cost": 0.0,
+                        "unique_individuals": 4
+                    },
+                    {
+                        "generation": 19,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.0,
+                        "best_fitness": 1.0,
+                        "average_cost": 0.0,
+                        "unique_individuals": 2
+                    },
+                    {
+                        "generation": 20,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.0,
+                        "best_fitness": 1.0,
+                        "average_cost": 0.0,
+                        "unique_individuals": 4
+                    },
+                    {
+                        "generation": 21,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.0,
+                        "best_fitness": 1.0,
+                        "average_cost": 0.0,
+                        "unique_individuals": 4
+                    },
+                    {
+                        "generation": 22,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.0,
+                        "best_fitness": 1.0,
+                        "average_cost": 0.0,
+                        "unique_individuals": 1
+                    },
+                    {
+                        "generation": 23,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.0,
+                        "best_fitness": 1.0,
+                        "average_cost": 0.0,
+                        "unique_individuals": 3
+                    },
+                    {
+                        "generation": 24,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.0,
+                        "best_fitness": 1.0,
+                        "average_cost": 0.0,
+                        "unique_individuals": 5
+                    },
+                    {
+                        "generation": 25,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.0,
+                        "best_fitness": 1.0,
+                        "average_cost": 0.0,
+                        "unique_individuals": 3
+                    },
+                    {
+                        "generation": 26,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.0,
+                        "best_fitness": 1.0,
+                        "average_cost": 0.0,
+                        "unique_individuals": 2
+                    },
+                    {
+                        "generation": 27,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.0,
+                        "best_fitness": 1.0,
+                        "average_cost": 0.0,
+                        "unique_individuals": 7
+                    },
+                    {
+                        "generation": 28,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.0,
+                        "best_fitness": 1.0,
+                        "average_cost": 0.0,
+                        "unique_individuals": 3
+                    },
+                    {
+                        "generation": 29,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.0,
+                        "best_fitness": 1.0,
+                        "average_cost": 0.0,
+                        "unique_individuals": 3
+                    },
+                    {
+                        "generation": 30,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.0,
+                        "best_fitness": 1.0,
+                        "average_cost": 0.0,
+                        "unique_individuals": 4
+                    },
+                    {
+                        "generation": 31,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.0,
+                        "best_fitness": 1.0,
+                        "average_cost": 0.0,
+                        "unique_individuals": 4
+                    },
+                    {
+                        "generation": 32,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.0,
+                        "best_fitness": 1.0,
+                        "average_cost": 0.0,
+                        "unique_individuals": 6
+                    },
+                    {
+                        "generation": 33,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.0,
+                        "best_fitness": 1.0,
+                        "average_cost": 0.0,
+                        "unique_individuals": 3
+                    },
+                    {
+                        "generation": 34,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.0,
+                        "best_fitness": 1.0,
+                        "average_cost": 0.0,
+                        "unique_individuals": 4
+                    },
+                    {
+                        "generation": 35,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.0,
+                        "best_fitness": 1.0,
+                        "average_cost": 0.0,
+                        "unique_individuals": 4
+                    },
+                    {
+                        "generation": 36,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.0,
+                        "best_fitness": 1.0,
+                        "average_cost": 0.0,
+                        "unique_individuals": 1
+                    },
+                    {
+                        "generation": 37,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.0,
+                        "best_fitness": 1.0,
+                        "average_cost": 0.0,
+                        "unique_individuals": 3
+                    },
+                    {
+                        "generation": 38,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.0,
+                        "best_fitness": 1.0,
+                        "average_cost": 0.0,
+                        "unique_individuals": 5
+                    },
+                    {
+                        "generation": 39,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.0,
+                        "best_fitness": 1.0,
+                        "average_cost": 0.0,
+                        "unique_individuals": 5
+                    },
+                    {
+                        "generation": 40,
+                        "best_chromosome": [
+                            40,
+                            40
+                        ],
+                        "best_cost": 0.0,
+                        "best_fitness": 1.0,
+                        "average_cost": 0.0,
+                        "unique_individuals": 1
+                    }
+                ],
+                "constraints_passed": true
+            }
+        }
+    ],
+    "warning": "Optimization uses a simplified mathematical queue simulation. Results are not measured SUMO or real-world traffic performance."
+}

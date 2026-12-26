@@ -1,0 +1,308 @@
+[
+    {
+        "area": "Koramangala",
+        "road": "Sony World Junction",
+        "historical_congestion": 94.13,
+        "historical_category": "High",
+        "historical_hotspot": true,
+        "available": true,
+        "matched_name": "Silverkey Executive Stays 39585 Koramangala Sony World Signal",
+        "address": "6th Cross Road, Koramangala 6th Block, Koramangala, Bengaluru 560095, Karnataka",
+        "latitude": 12.936706,
+        "longitude": 77.624804,
+        "area_matched": true,
+        "match_score": 100,
+        "match_type": "Provisional representative sampling point",
+        "verified": false
+    },
+    {
+        "area": "Koramangala",
+        "road": "Sarjapur Road",
+        "historical_congestion": 93.85,
+        "historical_category": "High",
+        "historical_hotspot": true,
+        "available": true,
+        "matched_name": "Sarjapur Road",
+        "address": "Sarjapur Road, Industrial Layout, Koramangala, Bengaluru 560034, Karnataka",
+        "latitude": 12.929308,
+        "longitude": 77.616686,
+        "area_matched": true,
+        "match_score": 140,
+        "match_type": "Provisional representative sampling point",
+        "verified": false
+    },
+    {
+        "area": "M.G. Road",
+        "road": "Anil Kumble Circle",
+        "historical_congestion": 90.78,
+        "historical_category": "High",
+        "historical_hotspot": true,
+        "available": false,
+        "reason": "No suitable road-name candidate."
+    },
+    {
+        "area": "M.G. Road",
+        "road": "Trinity Circle",
+        "historical_congestion": 90.37,
+        "historical_category": "High",
+        "historical_hotspot": true,
+        "available": true,
+        "matched_name": "Trinity Circle",
+        "address": "Trinity Church Road, Trinity Circle, Sivanchetti Gardens, Bengaluru 560042, Karnataka",
+        "latitude": 12.972622,
+        "longitude": 77.619612,
+        "area_matched": true,
+        "match_score": 130,
+        "match_type": "Provisional representative sampling point",
+        "verified": false
+    },
+    {
+        "area": "Indiranagar",
+        "road": "CMH Road",
+        "historical_congestion": 88.18,
+        "historical_category": "High",
+        "historical_hotspot": true,
+        "available": true,
+        "matched_name": "Chinmaya Mission Hospital Road",
+        "address": "Chinmaya Mission Hospital Road, Lakshmipuram, Ulsoor, Bengaluru 560008, Karnataka",
+        "latitude": 12.978341,
+        "longitude": 77.630919,
+        "area_matched": false,
+        "match_score": 110,
+        "match_type": "Provisional representative sampling point",
+        "verified": false
+    },
+    {
+        "area": "Indiranagar",
+        "road": "100 Feet Road",
+        "historical_congestion": 87.11,
+        "historical_category": "High",
+        "historical_hotspot": true,
+        "available": false,
+        "reason": "Multiple geographically separated candidates.",
+        "candidates": [
+            {
+                "name": "100 Feet Road",
+                "address": "100 Feet Road, Hal Stage 2, Indira Nagar, Bengaluru 560008, Karnataka",
+                "latitude": 12.973385,
+                "longitude": 77.641077,
+                "match_score": 110
+            },
+            {
+                "name": "100 Feet Road",
+                "address": "100, 100 Feet Road, Ittamadu, Banashankari Stage 3, Bengaluru 560085, Karnataka",
+                "latitude": 12.920315,
+                "longitude": 77.539969,
+                "match_score": 100
+            }
+        ]
+    },
+    {
+        "area": "Hebbal",
+        "road": "Hebbal Flyover",
+        "historical_congestion": 80.66,
+        "historical_category": "High",
+        "historical_hotspot": true,
+        "available": false,
+        "reason": "Multiple geographically separated candidates.",
+        "candidates": [
+            {
+                "name": "Hebbal Flyover",
+                "address": "Hebbal Flyover, Sanjay Nagar, Bengaluru 560006, Karnataka",
+                "latitude": 13.031971,
+                "longitude": 77.587442,
+                "match_score": 140
+            },
+            {
+                "name": "Hebbal Flyover",
+                "address": "Hebbal Flyover, Hebbal, Bengaluru 560024, Karnataka",
+                "latitude": 13.040752,
+                "longitude": 77.589864,
+                "match_score": 140
+            }
+        ]
+    },
+    {
+        "area": "Hebbal",
+        "road": "Ballari Road",
+        "historical_congestion": 79.51,
+        "historical_category": "High",
+        "historical_hotspot": true,
+        "available": false,
+        "reason": "Multiple geographically separated candidates.",
+        "candidates": [
+            {
+                "name": "Hebbal Police Station",
+                "address": "Bellary Road, Vinayak Nagar Hebbal, Hebbal, Bengaluru 560024, Karnataka",
+                "latitude": 13.038421,
+                "longitude": 77.589538,
+                "match_score": 115
+            },
+            {
+                "name": "Hebbal Circle",
+                "address": "Bellary Road, Hebbal Kempapura, Bengaluru 560024, Karnataka",
+                "latitude": 13.042884,
+                "longitude": 77.590471,
+                "match_score": 115
+            },
+            {
+                "name": "Bellary Road",
+                "address": "Bellary Road, Sanjay Nagar, Bengaluru 560006, Karnataka",
+                "latitude": 13.031971,
+                "longitude": 77.587442,
+                "match_score": 110
+            },
+            {
+                "name": "Bangalore Bellary Road",
+                "address": "Bangalore Bellary Road, Maruthi Nagar, Hebbal Kempapura, Bengaluru 560024, Karnataka",
+                "latitude": 13.044647,
+                "longitude": 77.590686,
+                "match_score": 110
+            },
+            {
+                "name": "Bellary Road & 1st Cross Road",
+                "address": "Bellary Road & 1st Cross Road, Ananda Nagar, Hebbal, Bengaluru 560024, Karnataka",
+                "latitude": 13.033596,
+                "longitude": 77.588323,
+                "match_score": 110
+            },
+            {
+                "name": "Bellary Road",
+                "address": "Bellary Road, Dena Bank Colony, Ganga Nagar, Bengaluru 560032, Karnataka",
+                "latitude": 13.024366,
+                "longitude": 77.585128,
+                "match_score": 110
+            }
+        ]
+    },
+    {
+        "area": "Jayanagar",
+        "road": "South End Circle",
+        "historical_congestion": 77.28,
+        "historical_category": "High",
+        "historical_hotspot": true,
+        "available": true,
+        "matched_name": "South End Circle",
+        "address": "Basavangudi, Bengaluru 560011, Karnataka",
+        "latitude": 12.936635,
+        "longitude": 77.579942,
+        "area_matched": false,
+        "match_score": 130,
+        "match_type": "Provisional representative sampling point",
+        "verified": false
+    },
+    {
+        "area": "Jayanagar",
+        "road": "Jayanagar 4th Block",
+        "historical_congestion": 76.71,
+        "historical_category": "High",
+        "historical_hotspot": true,
+        "available": true,
+        "matched_name": "Jayanagar 4th Block, Jaya Nagar Bengaluru, Karnataka",
+        "address": "Jayanagar 4th Block, Jaya Nagar Bengaluru, Karnataka",
+        "latitude": 12.929609,
+        "longitude": 77.581667,
+        "area_matched": true,
+        "match_score": 100,
+        "match_type": "Provisional representative sampling point",
+        "verified": false
+    },
+    {
+        "area": "Whitefield",
+        "road": "ITPL Main Road",
+        "historical_congestion": 71.1,
+        "historical_category": "High",
+        "historical_hotspot": true,
+        "available": false,
+        "reason": "Multiple geographically separated candidates.",
+        "candidates": [
+            {
+                "name": "ITPL Main Road",
+                "address": "ITPL Main Road, Industrial Estate Dodda Nekkundi, White Field, Bengaluru 560048, Karnataka",
+                "latitude": 12.98158,
+                "longitude": 77.708599,
+                "match_score": 110
+            },
+            {
+                "name": "ITPL Main Road",
+                "address": "ITPL Main Road, Seetharampalya, White Field, Bengaluru 560066, Karnataka",
+                "latitude": 12.987684,
+                "longitude": 77.72582,
+                "match_score": 110
+            }
+        ]
+    },
+    {
+        "area": "Whitefield",
+        "road": "Marathahalli Bridge",
+        "historical_congestion": 67.18,
+        "historical_category": "Medium",
+        "historical_hotspot": false,
+        "available": false,
+        "reason": "No suitable road-name candidate."
+    },
+    {
+        "area": "Yeshwanthpur",
+        "road": "Yeshwanthpur Circle",
+        "historical_congestion": 63.74,
+        "historical_category": "Medium",
+        "historical_hotspot": false,
+        "available": true,
+        "matched_name": "Yeshwanthpur Circle",
+        "address": "Tumkur Road, Yeshwanthpur, Bengaluru 560012, Karnataka",
+        "latitude": 13.018514,
+        "longitude": 77.557761,
+        "area_matched": true,
+        "match_score": 130,
+        "match_type": "Provisional representative sampling point",
+        "verified": false
+    },
+    {
+        "area": "Yeshwanthpur",
+        "road": "Tumkur Road",
+        "historical_congestion": 60.95,
+        "historical_category": "Medium",
+        "historical_hotspot": false,
+        "available": true,
+        "matched_name": "Tumkur Road",
+        "address": "Tumkur Road, Doctor Ambedkar Nagar, Yeshwanthpur, Bengaluru 560012, Karnataka",
+        "latitude": 13.017064,
+        "longitude": 77.556613,
+        "area_matched": true,
+        "match_score": 140,
+        "match_type": "Provisional representative sampling point",
+        "verified": false
+    },
+    {
+        "area": "Electronic City",
+        "road": "Hosur Road",
+        "historical_congestion": 55.2,
+        "historical_category": "Medium",
+        "historical_hotspot": false,
+        "available": true,
+        "matched_name": "Hosur Road",
+        "address": "Hosur Road, Electronic City, Bengaluru 560100, Karnataka",
+        "latitude": 12.850715,
+        "longitude": 77.668392,
+        "area_matched": true,
+        "match_score": 140,
+        "match_type": "Provisional representative sampling point",
+        "verified": false
+    },
+    {
+        "area": "Electronic City",
+        "road": "Silk Board Junction",
+        "historical_congestion": 53.7,
+        "historical_category": "Medium",
+        "historical_hotspot": false,
+        "available": true,
+        "matched_name": "Central Silk Board",
+        "address": "Outer Ring Road, KAS Officers Colony, BTM Layout II Stage, Bengaluru 560068, Karnataka",
+        "latitude": 12.916815,
+        "longitude": 77.621973,
+        "area_matched": false,
+        "match_score": 130,
+        "match_type": "Provisional representative sampling point",
+        "verified": false
+    }
+]

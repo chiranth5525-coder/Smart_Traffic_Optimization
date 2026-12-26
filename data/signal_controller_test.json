@@ -1,0 +1,543 @@
+{
+    "data_type": "Simulated directional traffic demand",
+    "cycle_time": 90,
+    "minimum_green": 15,
+    "maximum_green": 65,
+    "results": [
+        {
+            "scenario": {
+                "name": "Balanced Traffic",
+                "ns_demand": 50,
+                "ew_demand": 50
+            },
+            "fixed_plan": {
+                "controller": "Fixed-Time Controller",
+                "cycle_time": 90,
+                "north_south_green": 40,
+                "east_west_green": 40,
+                "yellow_time": 3,
+                "all_red_time": 2,
+                "north_south_green_percentage": 44.44,
+                "east_west_green_percentage": 44.44,
+                "constraints_passed": true,
+                "phases": [
+                    {
+                        "phase": 1,
+                        "north_south": "Green",
+                        "east_west": "Red",
+                        "duration": 40
+                    },
+                    {
+                        "phase": 2,
+                        "north_south": "Yellow",
+                        "east_west": "Red",
+                        "duration": 3
+                    },
+                    {
+                        "phase": 3,
+                        "north_south": "Red",
+                        "east_west": "Red",
+                        "duration": 2
+                    },
+                    {
+                        "phase": 4,
+                        "north_south": "Red",
+                        "east_west": "Green",
+                        "duration": 40
+                    },
+                    {
+                        "phase": 5,
+                        "north_south": "Red",
+                        "east_west": "Yellow",
+                        "duration": 3
+                    },
+                    {
+                        "phase": 6,
+                        "north_south": "Red",
+                        "east_west": "Red",
+                        "duration": 2
+                    }
+                ]
+            },
+            "adaptive_plan": {
+                "controller": "Adaptive Controller",
+                "cycle_time": 90,
+                "north_south_green": 40,
+                "east_west_green": 40,
+                "yellow_time": 3,
+                "all_red_time": 2,
+                "north_south_green_percentage": 44.44,
+                "east_west_green_percentage": 44.44,
+                "constraints_passed": true,
+                "phases": [
+                    {
+                        "phase": 1,
+                        "north_south": "Green",
+                        "east_west": "Red",
+                        "duration": 40
+                    },
+                    {
+                        "phase": 2,
+                        "north_south": "Yellow",
+                        "east_west": "Red",
+                        "duration": 3
+                    },
+                    {
+                        "phase": 3,
+                        "north_south": "Red",
+                        "east_west": "Red",
+                        "duration": 2
+                    },
+                    {
+                        "phase": 4,
+                        "north_south": "Red",
+                        "east_west": "Green",
+                        "duration": 40
+                    },
+                    {
+                        "phase": 5,
+                        "north_south": "Red",
+                        "east_west": "Yellow",
+                        "duration": 3
+                    },
+                    {
+                        "phase": 6,
+                        "north_south": "Red",
+                        "east_west": "Red",
+                        "duration": 2
+                    }
+                ],
+                "north_south_demand": 50,
+                "east_west_demand": 50
+            }
+        },
+        {
+            "scenario": {
+                "name": "Heavy North-South Traffic",
+                "ns_demand": 100,
+                "ew_demand": 30
+            },
+            "fixed_plan": {
+                "controller": "Fixed-Time Controller",
+                "cycle_time": 90,
+                "north_south_green": 40,
+                "east_west_green": 40,
+                "yellow_time": 3,
+                "all_red_time": 2,
+                "north_south_green_percentage": 44.44,
+                "east_west_green_percentage": 44.44,
+                "constraints_passed": true,
+                "phases": [
+                    {
+                        "phase": 1,
+                        "north_south": "Green",
+                        "east_west": "Red",
+                        "duration": 40
+                    },
+                    {
+                        "phase": 2,
+                        "north_south": "Yellow",
+                        "east_west": "Red",
+                        "duration": 3
+                    },
+                    {
+                        "phase": 3,
+                        "north_south": "Red",
+                        "east_west": "Red",
+                        "duration": 2
+                    },
+                    {
+                        "phase": 4,
+                        "north_south": "Red",
+                        "east_west": "Green",
+                        "duration": 40
+                    },
+                    {
+                        "phase": 5,
+                        "north_south": "Red",
+                        "east_west": "Yellow",
+                        "duration": 3
+                    },
+                    {
+                        "phase": 6,
+                        "north_south": "Red",
+                        "east_west": "Red",
+                        "duration": 2
+                    }
+                ]
+            },
+            "adaptive_plan": {
+                "controller": "Adaptive Controller",
+                "cycle_time": 90,
+                "north_south_green": 61,
+                "east_west_green": 19,
+                "yellow_time": 3,
+                "all_red_time": 2,
+                "north_south_green_percentage": 67.78,
+                "east_west_green_percentage": 21.11,
+                "constraints_passed": true,
+                "phases": [
+                    {
+                        "phase": 1,
+                        "north_south": "Green",
+                        "east_west": "Red",
+                        "duration": 61
+                    },
+                    {
+                        "phase": 2,
+                        "north_south": "Yellow",
+                        "east_west": "Red",
+                        "duration": 3
+                    },
+                    {
+                        "phase": 3,
+                        "north_south": "Red",
+                        "east_west": "Red",
+                        "duration": 2
+                    },
+                    {
+                        "phase": 4,
+                        "north_south": "Red",
+                        "east_west": "Green",
+                        "duration": 19
+                    },
+                    {
+                        "phase": 5,
+                        "north_south": "Red",
+                        "east_west": "Yellow",
+                        "duration": 3
+                    },
+                    {
+                        "phase": 6,
+                        "north_south": "Red",
+                        "east_west": "Red",
+                        "duration": 2
+                    }
+                ],
+                "north_south_demand": 100,
+                "east_west_demand": 30
+            }
+        },
+        {
+            "scenario": {
+                "name": "Heavy East-West Traffic",
+                "ns_demand": 30,
+                "ew_demand": 100
+            },
+            "fixed_plan": {
+                "controller": "Fixed-Time Controller",
+                "cycle_time": 90,
+                "north_south_green": 40,
+                "east_west_green": 40,
+                "yellow_time": 3,
+                "all_red_time": 2,
+                "north_south_green_percentage": 44.44,
+                "east_west_green_percentage": 44.44,
+                "constraints_passed": true,
+                "phases": [
+                    {
+                        "phase": 1,
+                        "north_south": "Green",
+                        "east_west": "Red",
+                        "duration": 40
+                    },
+                    {
+                        "phase": 2,
+                        "north_south": "Yellow",
+                        "east_west": "Red",
+                        "duration": 3
+                    },
+                    {
+                        "phase": 3,
+                        "north_south": "Red",
+                        "east_west": "Red",
+                        "duration": 2
+                    },
+                    {
+                        "phase": 4,
+                        "north_south": "Red",
+                        "east_west": "Green",
+                        "duration": 40
+                    },
+                    {
+                        "phase": 5,
+                        "north_south": "Red",
+                        "east_west": "Yellow",
+                        "duration": 3
+                    },
+                    {
+                        "phase": 6,
+                        "north_south": "Red",
+                        "east_west": "Red",
+                        "duration": 2
+                    }
+                ]
+            },
+            "adaptive_plan": {
+                "controller": "Adaptive Controller",
+                "cycle_time": 90,
+                "north_south_green": 19,
+                "east_west_green": 61,
+                "yellow_time": 3,
+                "all_red_time": 2,
+                "north_south_green_percentage": 21.11,
+                "east_west_green_percentage": 67.78,
+                "constraints_passed": true,
+                "phases": [
+                    {
+                        "phase": 1,
+                        "north_south": "Green",
+                        "east_west": "Red",
+                        "duration": 19
+                    },
+                    {
+                        "phase": 2,
+                        "north_south": "Yellow",
+                        "east_west": "Red",
+                        "duration": 3
+                    },
+                    {
+                        "phase": 3,
+                        "north_south": "Red",
+                        "east_west": "Red",
+                        "duration": 2
+                    },
+                    {
+                        "phase": 4,
+                        "north_south": "Red",
+                        "east_west": "Green",
+                        "duration": 61
+                    },
+                    {
+                        "phase": 5,
+                        "north_south": "Red",
+                        "east_west": "Yellow",
+                        "duration": 3
+                    },
+                    {
+                        "phase": 6,
+                        "north_south": "Red",
+                        "east_west": "Red",
+                        "duration": 2
+                    }
+                ],
+                "north_south_demand": 30,
+                "east_west_demand": 100
+            }
+        },
+        {
+            "scenario": {
+                "name": "Extreme North-South Demand",
+                "ns_demand": 150,
+                "ew_demand": 5
+            },
+            "fixed_plan": {
+                "controller": "Fixed-Time Controller",
+                "cycle_time": 90,
+                "north_south_green": 40,
+                "east_west_green": 40,
+                "yellow_time": 3,
+                "all_red_time": 2,
+                "north_south_green_percentage": 44.44,
+                "east_west_green_percentage": 44.44,
+                "constraints_passed": true,
+                "phases": [
+                    {
+                        "phase": 1,
+                        "north_south": "Green",
+                        "east_west": "Red",
+                        "duration": 40
+                    },
+                    {
+                        "phase": 2,
+                        "north_south": "Yellow",
+                        "east_west": "Red",
+                        "duration": 3
+                    },
+                    {
+                        "phase": 3,
+                        "north_south": "Red",
+                        "east_west": "Red",
+                        "duration": 2
+                    },
+                    {
+                        "phase": 4,
+                        "north_south": "Red",
+                        "east_west": "Green",
+                        "duration": 40
+                    },
+                    {
+                        "phase": 5,
+                        "north_south": "Red",
+                        "east_west": "Yellow",
+                        "duration": 3
+                    },
+                    {
+                        "phase": 6,
+                        "north_south": "Red",
+                        "east_west": "Red",
+                        "duration": 2
+                    }
+                ]
+            },
+            "adaptive_plan": {
+                "controller": "Adaptive Controller",
+                "cycle_time": 90,
+                "north_south_green": 65,
+                "east_west_green": 15,
+                "yellow_time": 3,
+                "all_red_time": 2,
+                "north_south_green_percentage": 72.22,
+                "east_west_green_percentage": 16.67,
+                "constraints_passed": true,
+                "phases": [
+                    {
+                        "phase": 1,
+                        "north_south": "Green",
+                        "east_west": "Red",
+                        "duration": 65
+                    },
+                    {
+                        "phase": 2,
+                        "north_south": "Yellow",
+                        "east_west": "Red",
+                        "duration": 3
+                    },
+                    {
+                        "phase": 3,
+                        "north_south": "Red",
+                        "east_west": "Red",
+                        "duration": 2
+                    },
+                    {
+                        "phase": 4,
+                        "north_south": "Red",
+                        "east_west": "Green",
+                        "duration": 15
+                    },
+                    {
+                        "phase": 5,
+                        "north_south": "Red",
+                        "east_west": "Yellow",
+                        "duration": 3
+                    },
+                    {
+                        "phase": 6,
+                        "north_south": "Red",
+                        "east_west": "Red",
+                        "duration": 2
+                    }
+                ],
+                "north_south_demand": 150,
+                "east_west_demand": 5
+            }
+        },
+        {
+            "scenario": {
+                "name": "No Traffic",
+                "ns_demand": 0,
+                "ew_demand": 0
+            },
+            "fixed_plan": {
+                "controller": "Fixed-Time Controller",
+                "cycle_time": 90,
+                "north_south_green": 40,
+                "east_west_green": 40,
+                "yellow_time": 3,
+                "all_red_time": 2,
+                "north_south_green_percentage": 44.44,
+                "east_west_green_percentage": 44.44,
+                "constraints_passed": true,
+                "phases": [
+                    {
+                        "phase": 1,
+                        "north_south": "Green",
+                        "east_west": "Red",
+                        "duration": 40
+                    },
+                    {
+                        "phase": 2,
+                        "north_south": "Yellow",
+                        "east_west": "Red",
+                        "duration": 3
+                    },
+                    {
+                        "phase": 3,
+                        "north_south": "Red",
+                        "east_west": "Red",
+                        "duration": 2
+                    },
+                    {
+                        "phase": 4,
+                        "north_south": "Red",
+                        "east_west": "Green",
+                        "duration": 40
+                    },
+                    {
+                        "phase": 5,
+                        "north_south": "Red",
+                        "east_west": "Yellow",
+                        "duration": 3
+                    },
+                    {
+                        "phase": 6,
+                        "north_south": "Red",
+                        "east_west": "Red",
+                        "duration": 2
+                    }
+                ]
+            },
+            "adaptive_plan": {
+                "controller": "Adaptive Controller",
+                "cycle_time": 90,
+                "north_south_green": 40,
+                "east_west_green": 40,
+                "yellow_time": 3,
+                "all_red_time": 2,
+                "north_south_green_percentage": 44.44,
+                "east_west_green_percentage": 44.44,
+                "constraints_passed": true,
+                "phases": [
+                    {
+                        "phase": 1,
+                        "north_south": "Green",
+                        "east_west": "Red",
+                        "duration": 40
+                    },
+                    {
+                        "phase": 2,
+                        "north_south": "Yellow",
+                        "east_west": "Red",
+                        "duration": 3
+                    },
+                    {
+                        "phase": 3,
+                        "north_south": "Red",
+                        "east_west": "Red",
+                        "duration": 2
+                    },
+                    {
+                        "phase": 4,
+                        "north_south": "Red",
+                        "east_west": "Green",
+                        "duration": 40
+                    },
+                    {
+                        "phase": 5,
+                        "north_south": "Red",
+                        "east_west": "Yellow",
+                        "duration": 3
+                    },
+                    {
+                        "phase": 6,
+                        "north_south": "Red",
+                        "east_west": "Red",
+                        "duration": 2
+                    }
+                ],
+                "north_south_demand": 0,
+                "east_west_demand": 0
+            }
+        }
+    ]
+}

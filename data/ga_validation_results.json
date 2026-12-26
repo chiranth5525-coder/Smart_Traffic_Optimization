@@ -1,0 +1,2409 @@
+{
+    "algorithm": "Genetic Algorithm",
+    "model_type": "Simplified mathematical queue model",
+    "random_seeds": [
+        1,
+        7,
+        13,
+        21,
+        42,
+        55,
+        77,
+        100,
+        123,
+        2026
+    ],
+    "optimality_tolerance": 1e-10,
+    "near_optimal_threshold_percentage": 1.0,
+    "overall_summary": {
+        "total_scenarios": 12,
+        "random_seeds_per_scenario": 10,
+        "total_ga_experiments": 120,
+        "additional_reproducibility_runs": 12,
+        "exact_optimum_matches": 120,
+        "overall_exact_success_rate": 100.0,
+        "near_optimal_matches": 120,
+        "overall_near_optimal_success_rate": 100.0,
+        "average_optimality_gap": 0.0,
+        "maximum_optimality_gap": 0.0,
+        "undefined_gap_runs": 0,
+        "average_ga_execution_time_ms": 12.811289163073525,
+        "average_exhaustive_time_ms": 18.882658342287566,
+        "average_convergence_generation": 1.6833333333333333,
+        "maximum_convergence_generation": 8,
+        "total_ga_unique_evaluations": 3275,
+        "actual_reference_evaluations": 612,
+        "equivalent_exhaustive_evaluations": 6120,
+        "evaluation_reduction_percentage": 46.48692810457516,
+        "constraint_violations": 0,
+        "all_reproducibility_checks_passed": true,
+        "total_validation_time_seconds": 1.950304500060156
+    },
+    "scenario_results": [
+        {
+            "scenario": "No Traffic",
+            "north_south_demand": 0,
+            "east_west_demand": 0,
+            "reference": {
+                "best_chromosome": [
+                    40,
+                    40
+                ],
+                "best_cost": 0.0,
+                "best_fitness": 1.0,
+                "execution_time_ms": 21.923799999058247,
+                "fitness_evaluations": 51
+            },
+            "summary": {
+                "total_runs": 10,
+                "exact_optimum_matches": 10,
+                "exact_success_rate": 100.0,
+                "near_optimal_matches": 10,
+                "near_optimal_success_rate": 100.0,
+                "average_optimality_gap": 0.0,
+                "maximum_optimality_gap": 0.0,
+                "undefined_gap_runs": 0,
+                "average_best_cost": 0.0,
+                "cost_standard_deviation": 0.0,
+                "average_ga_time_ms": 14.519400021526963,
+                "reference_time_ms": 21.923799999058247,
+                "average_convergence_generation": 0,
+                "maximum_convergence_generation": 0,
+                "average_unique_evaluations": 26.5,
+                "evaluation_reduction_percentage": 48.0392156862745,
+                "constraint_violations": 0,
+                "reproducible": true
+            },
+            "runs": [
+                {
+                    "seed": 1,
+                    "best_chromosome": [
+                        40,
+                        40
+                    ],
+                    "best_cost": 0.0,
+                    "best_fitness": 1.0,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 14.139900100417435,
+                    "convergence_generation": 0,
+                    "unique_fitness_evaluations": 26,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 7,
+                    "best_chromosome": [
+                        40,
+                        40
+                    ],
+                    "best_cost": 0.0,
+                    "best_fitness": 1.0,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 14.719600090757012,
+                    "convergence_generation": 0,
+                    "unique_fitness_evaluations": 27,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 13,
+                    "best_chromosome": [
+                        40,
+                        40
+                    ],
+                    "best_cost": 0.0,
+                    "best_fitness": 1.0,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 16.80989994201809,
+                    "convergence_generation": 0,
+                    "unique_fitness_evaluations": 31,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 21,
+                    "best_chromosome": [
+                        40,
+                        40
+                    ],
+                    "best_cost": 0.0,
+                    "best_fitness": 1.0,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 13.358999975025654,
+                    "convergence_generation": 0,
+                    "unique_fitness_evaluations": 24,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 42,
+                    "best_chromosome": [
+                        40,
+                        40
+                    ],
+                    "best_cost": 0.0,
+                    "best_fitness": 1.0,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 16.412400058470666,
+                    "convergence_generation": 0,
+                    "unique_fitness_evaluations": 31,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 55,
+                    "best_chromosome": [
+                        40,
+                        40
+                    ],
+                    "best_cost": 0.0,
+                    "best_fitness": 1.0,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 12.795499991625547,
+                    "convergence_generation": 0,
+                    "unique_fitness_evaluations": 22,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 77,
+                    "best_chromosome": [
+                        40,
+                        40
+                    ],
+                    "best_cost": 0.0,
+                    "best_fitness": 1.0,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 15.715999994426966,
+                    "convergence_generation": 0,
+                    "unique_fitness_evaluations": 29,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 100,
+                    "best_chromosome": [
+                        40,
+                        40
+                    ],
+                    "best_cost": 0.0,
+                    "best_fitness": 1.0,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 13.645900064148009,
+                    "convergence_generation": 0,
+                    "unique_fitness_evaluations": 24,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 123,
+                    "best_chromosome": [
+                        40,
+                        40
+                    ],
+                    "best_cost": 0.0,
+                    "best_fitness": 1.0,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 13.397800037637353,
+                    "convergence_generation": 0,
+                    "unique_fitness_evaluations": 24,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 2026,
+                    "best_chromosome": [
+                        40,
+                        40
+                    ],
+                    "best_cost": 0.0,
+                    "best_fitness": 1.0,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 14.19799996074289,
+                    "convergence_generation": 0,
+                    "unique_fitness_evaluations": 27,
+                    "constraints_passed": true
+                }
+            ]
+        },
+        {
+            "scenario": "Very Light Traffic",
+            "north_south_demand": 5,
+            "east_west_demand": 5,
+            "reference": {
+                "best_chromosome": [
+                    40,
+                    40
+                ],
+                "best_cost": 0.023362962962962947,
+                "best_fitness": 0.9771704040418663,
+                "execution_time_ms": 19.72009998280555,
+                "fitness_evaluations": 51
+            },
+            "summary": {
+                "total_runs": 10,
+                "exact_optimum_matches": 10,
+                "exact_success_rate": 100.0,
+                "near_optimal_matches": 10,
+                "near_optimal_success_rate": 100.0,
+                "average_optimality_gap": 0.0,
+                "maximum_optimality_gap": 0.0,
+                "undefined_gap_runs": 0,
+                "average_best_cost": 0.023362962962962947,
+                "cost_standard_deviation": 0.0,
+                "average_ga_time_ms": 12.566489970777184,
+                "reference_time_ms": 19.72009998280555,
+                "average_convergence_generation": 0,
+                "maximum_convergence_generation": 0,
+                "average_unique_evaluations": 27.2,
+                "evaluation_reduction_percentage": 46.666666666666664,
+                "constraint_violations": 0,
+                "reproducible": true
+            },
+            "runs": [
+                {
+                    "seed": 1,
+                    "best_chromosome": [
+                        40,
+                        40
+                    ],
+                    "best_cost": 0.023362962962962947,
+                    "best_fitness": 0.9771704040418663,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 12.745099957101047,
+                    "convergence_generation": 0,
+                    "unique_fitness_evaluations": 27,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 7,
+                    "best_chromosome": [
+                        40,
+                        40
+                    ],
+                    "best_cost": 0.023362962962962947,
+                    "best_fitness": 0.9771704040418663,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 12.868199963122606,
+                    "convergence_generation": 0,
+                    "unique_fitness_evaluations": 28,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 13,
+                    "best_chromosome": [
+                        40,
+                        40
+                    ],
+                    "best_cost": 0.023362962962962947,
+                    "best_fitness": 0.9771704040418663,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 14.073799946345389,
+                    "convergence_generation": 0,
+                    "unique_fitness_evaluations": 31,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 21,
+                    "best_chromosome": [
+                        40,
+                        40
+                    ],
+                    "best_cost": 0.023362962962962947,
+                    "best_fitness": 0.9771704040418663,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 11.747299926355481,
+                    "convergence_generation": 0,
+                    "unique_fitness_evaluations": 25,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 42,
+                    "best_chromosome": [
+                        40,
+                        40
+                    ],
+                    "best_cost": 0.023362962962962947,
+                    "best_fitness": 0.9771704040418663,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 14.637899934314191,
+                    "convergence_generation": 0,
+                    "unique_fitness_evaluations": 33,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 55,
+                    "best_chromosome": [
+                        40,
+                        40
+                    ],
+                    "best_cost": 0.023362962962962947,
+                    "best_fitness": 0.9771704040418663,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 10.884599993005395,
+                    "convergence_generation": 0,
+                    "unique_fitness_evaluations": 23,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 77,
+                    "best_chromosome": [
+                        40,
+                        40
+                    ],
+                    "best_cost": 0.023362962962962947,
+                    "best_fitness": 0.9771704040418663,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 13.198600034229457,
+                    "convergence_generation": 0,
+                    "unique_fitness_evaluations": 29,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 100,
+                    "best_chromosome": [
+                        40,
+                        40
+                    ],
+                    "best_cost": 0.023362962962962947,
+                    "best_fitness": 0.9771704040418663,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 11.723699979484081,
+                    "convergence_generation": 0,
+                    "unique_fitness_evaluations": 25,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 123,
+                    "best_chromosome": [
+                        40,
+                        40
+                    ],
+                    "best_cost": 0.023362962962962947,
+                    "best_fitness": 0.9771704040418663,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 11.71939994674176,
+                    "convergence_generation": 0,
+                    "unique_fitness_evaluations": 25,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 2026,
+                    "best_chromosome": [
+                        40,
+                        40
+                    ],
+                    "best_cost": 0.023362962962962947,
+                    "best_fitness": 0.9771704040418663,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 12.06630002707243,
+                    "convergence_generation": 0,
+                    "unique_fitness_evaluations": 26,
+                    "constraints_passed": true
+                }
+            ]
+        },
+        {
+            "scenario": "Balanced Traffic",
+            "north_south_demand": 30,
+            "east_west_demand": 30,
+            "reference": {
+                "best_chromosome": [
+                    40,
+                    40
+                ],
+                "best_cost": 0.02656141975308643,
+                "best_fitness": 0.9741258348093044,
+                "execution_time_ms": 18.59730004798621,
+                "fitness_evaluations": 51
+            },
+            "summary": {
+                "total_runs": 10,
+                "exact_optimum_matches": 10,
+                "exact_success_rate": 100.0,
+                "near_optimal_matches": 10,
+                "near_optimal_success_rate": 100.0,
+                "average_optimality_gap": 0.0,
+                "maximum_optimality_gap": 0.0,
+                "undefined_gap_runs": 0,
+                "average_best_cost": 0.02656141975308643,
+                "cost_standard_deviation": 0.0,
+                "average_ga_time_ms": 12.254710006527603,
+                "reference_time_ms": 18.59730004798621,
+                "average_convergence_generation": 0,
+                "maximum_convergence_generation": 0,
+                "average_unique_evaluations": 26.6,
+                "evaluation_reduction_percentage": 47.843137254901954,
+                "constraint_violations": 0,
+                "reproducible": true
+            },
+            "runs": [
+                {
+                    "seed": 1,
+                    "best_chromosome": [
+                        40,
+                        40
+                    ],
+                    "best_cost": 0.02656141975308643,
+                    "best_fitness": 0.9741258348093044,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 11.425900040194392,
+                    "convergence_generation": 0,
+                    "unique_fitness_evaluations": 26,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 7,
+                    "best_chromosome": [
+                        40,
+                        40
+                    ],
+                    "best_cost": 0.02656141975308643,
+                    "best_fitness": 0.9741258348093044,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 13.168300036340952,
+                    "convergence_generation": 0,
+                    "unique_fitness_evaluations": 29,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 13,
+                    "best_chromosome": [
+                        40,
+                        40
+                    ],
+                    "best_cost": 0.02656141975308643,
+                    "best_fitness": 0.9741258348093044,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 13.589399983175099,
+                    "convergence_generation": 0,
+                    "unique_fitness_evaluations": 30,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 21,
+                    "best_chromosome": [
+                        40,
+                        40
+                    ],
+                    "best_cost": 0.02656141975308643,
+                    "best_fitness": 0.9741258348093044,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 10.934800026006997,
+                    "convergence_generation": 0,
+                    "unique_fitness_evaluations": 23,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 42,
+                    "best_chromosome": [
+                        40,
+                        40
+                    ],
+                    "best_cost": 0.02656141975308643,
+                    "best_fitness": 0.9741258348093044,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 14.313500025309622,
+                    "convergence_generation": 0,
+                    "unique_fitness_evaluations": 32,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 55,
+                    "best_chromosome": [
+                        40,
+                        40
+                    ],
+                    "best_cost": 0.02656141975308643,
+                    "best_fitness": 0.9741258348093044,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 10.622899979352951,
+                    "convergence_generation": 0,
+                    "unique_fitness_evaluations": 22,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 77,
+                    "best_chromosome": [
+                        40,
+                        40
+                    ],
+                    "best_cost": 0.02656141975308643,
+                    "best_fitness": 0.9741258348093044,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 13.088100007735193,
+                    "convergence_generation": 0,
+                    "unique_fitness_evaluations": 29,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 100,
+                    "best_chromosome": [
+                        40,
+                        40
+                    ],
+                    "best_cost": 0.02656141975308643,
+                    "best_fitness": 0.9741258348093044,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 11.70449994970113,
+                    "convergence_generation": 0,
+                    "unique_fitness_evaluations": 25,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 123,
+                    "best_chromosome": [
+                        40,
+                        40
+                    ],
+                    "best_cost": 0.02656141975308643,
+                    "best_fitness": 0.9741258348093044,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 11.345000006258488,
+                    "convergence_generation": 0,
+                    "unique_fitness_evaluations": 24,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 2026,
+                    "best_chromosome": [
+                        40,
+                        40
+                    ],
+                    "best_cost": 0.02656141975308643,
+                    "best_fitness": 0.9741258348093044,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 12.354700011201203,
+                    "convergence_generation": 0,
+                    "unique_fitness_evaluations": 26,
+                    "constraints_passed": true
+                }
+            ]
+        },
+        {
+            "scenario": "Moderate North-South",
+            "north_south_demand": 40,
+            "east_west_demand": 25,
+            "reference": {
+                "best_chromosome": [
+                    55,
+                    25
+                ],
+                "best_cost": 0.025426495726496082,
+                "best_fitness": 0.9752039801658511,
+                "execution_time_ms": 18.617600086145103,
+                "fitness_evaluations": 51
+            },
+            "summary": {
+                "total_runs": 10,
+                "exact_optimum_matches": 10,
+                "exact_success_rate": 100.0,
+                "near_optimal_matches": 10,
+                "near_optimal_success_rate": 100.0,
+                "average_optimality_gap": 0.0,
+                "maximum_optimality_gap": 0.0,
+                "undefined_gap_runs": 0,
+                "average_best_cost": 0.025426495726496082,
+                "cost_standard_deviation": 0.0,
+                "average_ga_time_ms": 13.34418001351878,
+                "reference_time_ms": 18.617600086145103,
+                "average_convergence_generation": 3.2,
+                "maximum_convergence_generation": 8,
+                "average_unique_evaluations": 29.2,
+                "evaluation_reduction_percentage": 42.74509803921569,
+                "constraint_violations": 0,
+                "reproducible": true
+            },
+            "runs": [
+                {
+                    "seed": 1,
+                    "best_chromosome": [
+                        55,
+                        25
+                    ],
+                    "best_cost": 0.025426495726496082,
+                    "best_fitness": 0.9752039801658511,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 13.727899990044534,
+                    "convergence_generation": 8,
+                    "unique_fitness_evaluations": 31,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 7,
+                    "best_chromosome": [
+                        55,
+                        25
+                    ],
+                    "best_cost": 0.025426495726496082,
+                    "best_fitness": 0.9752039801658511,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 15.016400022432208,
+                    "convergence_generation": 3,
+                    "unique_fitness_evaluations": 34,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 13,
+                    "best_chromosome": [
+                        55,
+                        25
+                    ],
+                    "best_cost": 0.025426495726496082,
+                    "best_fitness": 0.9752039801658511,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 14.279399998486042,
+                    "convergence_generation": 2,
+                    "unique_fitness_evaluations": 31,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 21,
+                    "best_chromosome": [
+                        55,
+                        25
+                    ],
+                    "best_cost": 0.025426495726496082,
+                    "best_fitness": 0.9752039801658511,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 12.288800091482699,
+                    "convergence_generation": 0,
+                    "unique_fitness_evaluations": 27,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 42,
+                    "best_chromosome": [
+                        55,
+                        25
+                    ],
+                    "best_cost": 0.025426495726496082,
+                    "best_fitness": 0.9752039801658511,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 13.142999960109591,
+                    "convergence_generation": 2,
+                    "unique_fitness_evaluations": 28,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 55,
+                    "best_chromosome": [
+                        55,
+                        25
+                    ],
+                    "best_cost": 0.025426495726496082,
+                    "best_fitness": 0.9752039801658511,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 13.709100079722703,
+                    "convergence_generation": 4,
+                    "unique_fitness_evaluations": 31,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 77,
+                    "best_chromosome": [
+                        55,
+                        25
+                    ],
+                    "best_cost": 0.025426495726496082,
+                    "best_fitness": 0.9752039801658511,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 12.208799947984517,
+                    "convergence_generation": 0,
+                    "unique_fitness_evaluations": 25,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 100,
+                    "best_chromosome": [
+                        55,
+                        25
+                    ],
+                    "best_cost": 0.025426495726496082,
+                    "best_fitness": 0.9752039801658511,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 13.402199954725802,
+                    "convergence_generation": 5,
+                    "unique_fitness_evaluations": 29,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 123,
+                    "best_chromosome": [
+                        55,
+                        25
+                    ],
+                    "best_cost": 0.025426495726496082,
+                    "best_fitness": 0.9752039801658511,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 13.951500062830746,
+                    "convergence_generation": 4,
+                    "unique_fitness_evaluations": 30,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 2026,
+                    "best_chromosome": [
+                        55,
+                        25
+                    ],
+                    "best_cost": 0.025426495726496082,
+                    "best_fitness": 0.9752039801658511,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 11.714700027368963,
+                    "convergence_generation": 4,
+                    "unique_fitness_evaluations": 26,
+                    "constraints_passed": true
+                }
+            ]
+        },
+        {
+            "scenario": "Moderate East-West",
+            "north_south_demand": 25,
+            "east_west_demand": 40,
+            "reference": {
+                "best_chromosome": [
+                    30,
+                    50
+                ],
+                "best_cost": 0.025765811965811975,
+                "best_fitness": 0.9748813894309526,
+                "execution_time_ms": 17.892200034111738,
+                "fitness_evaluations": 51
+            },
+            "summary": {
+                "total_runs": 10,
+                "exact_optimum_matches": 10,
+                "exact_success_rate": 100.0,
+                "near_optimal_matches": 10,
+                "near_optimal_success_rate": 100.0,
+                "average_optimality_gap": 0.0,
+                "maximum_optimality_gap": 0.0,
+                "undefined_gap_runs": 0,
+                "average_best_cost": 0.025765811965811975,
+                "cost_standard_deviation": 0.0,
+                "average_ga_time_ms": 12.40239996695891,
+                "reference_time_ms": 17.892200034111738,
+                "average_convergence_generation": 1.2,
+                "maximum_convergence_generation": 4,
+                "average_unique_evaluations": 27,
+                "evaluation_reduction_percentage": 47.05882352941176,
+                "constraint_violations": 0,
+                "reproducible": true
+            },
+            "runs": [
+                {
+                    "seed": 1,
+                    "best_chromosome": [
+                        30,
+                        50
+                    ],
+                    "best_cost": 0.025765811965811975,
+                    "best_fitness": 0.9748813894309526,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 13.159899972379208,
+                    "convergence_generation": 3,
+                    "unique_fitness_evaluations": 30,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 7,
+                    "best_chromosome": [
+                        30,
+                        50
+                    ],
+                    "best_cost": 0.025765811965811975,
+                    "best_fitness": 0.9748813894309526,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 12.71209993865341,
+                    "convergence_generation": 0,
+                    "unique_fitness_evaluations": 28,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 13,
+                    "best_chromosome": [
+                        30,
+                        50
+                    ],
+                    "best_cost": 0.025765811965811975,
+                    "best_fitness": 0.9748813894309526,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 11.903999955393374,
+                    "convergence_generation": 1,
+                    "unique_fitness_evaluations": 25,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 21,
+                    "best_chromosome": [
+                        30,
+                        50
+                    ],
+                    "best_cost": 0.025765811965811975,
+                    "best_fitness": 0.9748813894309526,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 12.657499988563359,
+                    "convergence_generation": 0,
+                    "unique_fitness_evaluations": 27,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 42,
+                    "best_chromosome": [
+                        30,
+                        50
+                    ],
+                    "best_cost": 0.025765811965811975,
+                    "best_fitness": 0.9748813894309526,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 12.625499977730215,
+                    "convergence_generation": 0,
+                    "unique_fitness_evaluations": 28,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 55,
+                    "best_chromosome": [
+                        30,
+                        50
+                    ],
+                    "best_cost": 0.025765811965811975,
+                    "best_fitness": 0.9748813894309526,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 11.083699995651841,
+                    "convergence_generation": 4,
+                    "unique_fitness_evaluations": 24,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 77,
+                    "best_chromosome": [
+                        30,
+                        50
+                    ],
+                    "best_cost": 0.025765811965811975,
+                    "best_fitness": 0.9748813894309526,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 11.260199942626059,
+                    "convergence_generation": 0,
+                    "unique_fitness_evaluations": 24,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 100,
+                    "best_chromosome": [
+                        30,
+                        50
+                    ],
+                    "best_cost": 0.025765811965811975,
+                    "best_fitness": 0.9748813894309526,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 13.12679995317012,
+                    "convergence_generation": 1,
+                    "unique_fitness_evaluations": 29,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 123,
+                    "best_chromosome": [
+                        30,
+                        50
+                    ],
+                    "best_cost": 0.025765811965811975,
+                    "best_fitness": 0.9748813894309526,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 12.72539992351085,
+                    "convergence_generation": 1,
+                    "unique_fitness_evaluations": 26,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 2026,
+                    "best_chromosome": [
+                        30,
+                        50
+                    ],
+                    "best_cost": 0.025765811965811975,
+                    "best_fitness": 0.9748813894309526,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 12.768900021910667,
+                    "convergence_generation": 2,
+                    "unique_fitness_evaluations": 29,
+                    "constraints_passed": true
+                }
+            ]
+        },
+        {
+            "scenario": "Heavy North-South",
+            "north_south_demand": 55,
+            "east_west_demand": 15,
+            "reference": {
+                "best_chromosome": [
+                    65,
+                    15
+                ],
+                "best_cost": 0.019582231040564366,
+                "best_fitness": 0.9807938678760817,
+                "execution_time_ms": 19.292299984954298,
+                "fitness_evaluations": 51
+            },
+            "summary": {
+                "total_runs": 10,
+                "exact_optimum_matches": 10,
+                "exact_success_rate": 100.0,
+                "near_optimal_matches": 10,
+                "near_optimal_success_rate": 100.0,
+                "average_optimality_gap": 0.0,
+                "maximum_optimality_gap": 0.0,
+                "undefined_gap_runs": 0,
+                "average_best_cost": 0.019582231040564366,
+                "cost_standard_deviation": 0.0,
+                "average_ga_time_ms": 12.890120001975447,
+                "reference_time_ms": 19.292299984954298,
+                "average_convergence_generation": 2.4,
+                "maximum_convergence_generation": 8,
+                "average_unique_evaluations": 28.1,
+                "evaluation_reduction_percentage": 44.90196078431372,
+                "constraint_violations": 0,
+                "reproducible": true
+            },
+            "runs": [
+                {
+                    "seed": 1,
+                    "best_chromosome": [
+                        65,
+                        15
+                    ],
+                    "best_cost": 0.019582231040564366,
+                    "best_fitness": 0.9807938678760817,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 11.57420000527054,
+                    "convergence_generation": 0,
+                    "unique_fitness_evaluations": 26,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 7,
+                    "best_chromosome": [
+                        65,
+                        15
+                    ],
+                    "best_cost": 0.019582231040564366,
+                    "best_fitness": 0.9807938678760817,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 16.29210007376969,
+                    "convergence_generation": 8,
+                    "unique_fitness_evaluations": 37,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 13,
+                    "best_chromosome": [
+                        65,
+                        15
+                    ],
+                    "best_cost": 0.019582231040564366,
+                    "best_fitness": 0.9807938678760817,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 12.27649999782443,
+                    "convergence_generation": 3,
+                    "unique_fitness_evaluations": 26,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 21,
+                    "best_chromosome": [
+                        65,
+                        15
+                    ],
+                    "best_cost": 0.019582231040564366,
+                    "best_fitness": 0.9807938678760817,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 11.858399957418442,
+                    "convergence_generation": 0,
+                    "unique_fitness_evaluations": 25,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 42,
+                    "best_chromosome": [
+                        65,
+                        15
+                    ],
+                    "best_cost": 0.019582231040564366,
+                    "best_fitness": 0.9807938678760817,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 14.505199971608818,
+                    "convergence_generation": 2,
+                    "unique_fitness_evaluations": 33,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 55,
+                    "best_chromosome": [
+                        65,
+                        15
+                    ],
+                    "best_cost": 0.019582231040564366,
+                    "best_fitness": 0.9807938678760817,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 12.794499984011054,
+                    "convergence_generation": 2,
+                    "unique_fitness_evaluations": 28,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 77,
+                    "best_chromosome": [
+                        65,
+                        15
+                    ],
+                    "best_cost": 0.019582231040564366,
+                    "best_fitness": 0.9807938678760817,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 13.215899933129549,
+                    "convergence_generation": 6,
+                    "unique_fitness_evaluations": 29,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 100,
+                    "best_chromosome": [
+                        65,
+                        15
+                    ],
+                    "best_cost": 0.019582231040564366,
+                    "best_fitness": 0.9807938678760817,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 12.153000105172396,
+                    "convergence_generation": 2,
+                    "unique_fitness_evaluations": 26,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 123,
+                    "best_chromosome": [
+                        65,
+                        15
+                    ],
+                    "best_cost": 0.019582231040564366,
+                    "best_fitness": 0.9807938678760817,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 13.286000001244247,
+                    "convergence_generation": 1,
+                    "unique_fitness_evaluations": 29,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 2026,
+                    "best_chromosome": [
+                        65,
+                        15
+                    ],
+                    "best_cost": 0.019582231040564366,
+                    "best_fitness": 0.9807938678760817,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 10.945399990305305,
+                    "convergence_generation": 0,
+                    "unique_fitness_evaluations": 22,
+                    "constraints_passed": true
+                }
+            ]
+        },
+        {
+            "scenario": "Heavy East-West",
+            "north_south_demand": 15,
+            "east_west_demand": 55,
+            "reference": {
+                "best_chromosome": [
+                    15,
+                    65
+                ],
+                "best_cost": 0.01950873015873015,
+                "best_fitness": 0.9808645776327066,
+                "execution_time_ms": 18.754599965177476,
+                "fitness_evaluations": 51
+            },
+            "summary": {
+                "total_runs": 10,
+                "exact_optimum_matches": 10,
+                "exact_success_rate": 100.0,
+                "near_optimal_matches": 10,
+                "near_optimal_success_rate": 100.0,
+                "average_optimality_gap": 0.0,
+                "maximum_optimality_gap": 0.0,
+                "undefined_gap_runs": 0,
+                "average_best_cost": 0.01950873015873015,
+                "cost_standard_deviation": 0.0,
+                "average_ga_time_ms": 12.16557000298053,
+                "reference_time_ms": 18.754599965177476,
+                "average_convergence_generation": 2.3,
+                "maximum_convergence_generation": 6,
+                "average_unique_evaluations": 25.8,
+                "evaluation_reduction_percentage": 49.411764705882355,
+                "constraint_violations": 0,
+                "reproducible": true
+            },
+            "runs": [
+                {
+                    "seed": 1,
+                    "best_chromosome": [
+                        15,
+                        65
+                    ],
+                    "best_cost": 0.01950873015873015,
+                    "best_fitness": 0.9808645776327066,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 12.97889999113977,
+                    "convergence_generation": 1,
+                    "unique_fitness_evaluations": 26,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 7,
+                    "best_chromosome": [
+                        15,
+                        65
+                    ],
+                    "best_cost": 0.01950873015873015,
+                    "best_fitness": 0.9808645776327066,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 11.247900081798434,
+                    "convergence_generation": 2,
+                    "unique_fitness_evaluations": 24,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 13,
+                    "best_chromosome": [
+                        15,
+                        65
+                    ],
+                    "best_cost": 0.01950873015873015,
+                    "best_fitness": 0.9808645776327066,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 11.254500015638769,
+                    "convergence_generation": 3,
+                    "unique_fitness_evaluations": 24,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 21,
+                    "best_chromosome": [
+                        15,
+                        65
+                    ],
+                    "best_cost": 0.01950873015873015,
+                    "best_fitness": 0.9808645776327066,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 11.527199996635318,
+                    "convergence_generation": 0,
+                    "unique_fitness_evaluations": 24,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 42,
+                    "best_chromosome": [
+                        15,
+                        65
+                    ],
+                    "best_cost": 0.01950873015873015,
+                    "best_fitness": 0.9808645776327066,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 10.450600064359605,
+                    "convergence_generation": 2,
+                    "unique_fitness_evaluations": 21,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 55,
+                    "best_chromosome": [
+                        15,
+                        65
+                    ],
+                    "best_cost": 0.01950873015873015,
+                    "best_fitness": 0.9808645776327066,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 14.289199956692755,
+                    "convergence_generation": 6,
+                    "unique_fitness_evaluations": 30,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 77,
+                    "best_chromosome": [
+                        15,
+                        65
+                    ],
+                    "best_cost": 0.01950873015873015,
+                    "best_fitness": 0.9808645776327066,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 12.13440007995814,
+                    "convergence_generation": 0,
+                    "unique_fitness_evaluations": 27,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 100,
+                    "best_chromosome": [
+                        15,
+                        65
+                    ],
+                    "best_cost": 0.01950873015873015,
+                    "best_fitness": 0.9808645776327066,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 13.72399996034801,
+                    "convergence_generation": 3,
+                    "unique_fitness_evaluations": 30,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 123,
+                    "best_chromosome": [
+                        15,
+                        65
+                    ],
+                    "best_cost": 0.01950873015873015,
+                    "best_fitness": 0.9808645776327066,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 9.874299983493984,
+                    "convergence_generation": 2,
+                    "unique_fitness_evaluations": 20,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 2026,
+                    "best_chromosome": [
+                        15,
+                        65
+                    ],
+                    "best_cost": 0.01950873015873015,
+                    "best_fitness": 0.9808645776327066,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 14.174699899740517,
+                    "convergence_generation": 4,
+                    "unique_fitness_evaluations": 32,
+                    "constraints_passed": true
+                }
+            ]
+        },
+        {
+            "scenario": "North-South Only",
+            "north_south_demand": 60,
+            "east_west_demand": 0,
+            "reference": {
+                "best_chromosome": [
+                    65,
+                    15
+                ],
+                "best_cost": 0.019297839506172833,
+                "best_fitness": 0.9810675165214494,
+                "execution_time_ms": 18.243600032292306,
+                "fitness_evaluations": 51
+            },
+            "summary": {
+                "total_runs": 10,
+                "exact_optimum_matches": 10,
+                "exact_success_rate": 100.0,
+                "near_optimal_matches": 10,
+                "near_optimal_success_rate": 100.0,
+                "average_optimality_gap": 0.0,
+                "maximum_optimality_gap": 0.0,
+                "undefined_gap_runs": 0,
+                "average_best_cost": 0.019297839506172833,
+                "cost_standard_deviation": 0.0,
+                "average_ga_time_ms": 12.751600018236786,
+                "reference_time_ms": 18.243600032292306,
+                "average_convergence_generation": 2.4,
+                "maximum_convergence_generation": 8,
+                "average_unique_evaluations": 28.1,
+                "evaluation_reduction_percentage": 44.90196078431372,
+                "constraint_violations": 0,
+                "reproducible": true
+            },
+            "runs": [
+                {
+                    "seed": 1,
+                    "best_chromosome": [
+                        65,
+                        15
+                    ],
+                    "best_cost": 0.019297839506172833,
+                    "best_fitness": 0.9810675165214494,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 11.962100048549473,
+                    "convergence_generation": 0,
+                    "unique_fitness_evaluations": 26,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 7,
+                    "best_chromosome": [
+                        65,
+                        15
+                    ],
+                    "best_cost": 0.019297839506172833,
+                    "best_fitness": 0.9810675165214494,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 16.291200066916645,
+                    "convergence_generation": 8,
+                    "unique_fitness_evaluations": 37,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 13,
+                    "best_chromosome": [
+                        65,
+                        15
+                    ],
+                    "best_cost": 0.019297839506172833,
+                    "best_fitness": 0.9810675165214494,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 11.885099927894771,
+                    "convergence_generation": 3,
+                    "unique_fitness_evaluations": 26,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 21,
+                    "best_chromosome": [
+                        65,
+                        15
+                    ],
+                    "best_cost": 0.019297839506172833,
+                    "best_fitness": 0.9810675165214494,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 11.705099954269826,
+                    "convergence_generation": 0,
+                    "unique_fitness_evaluations": 25,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 42,
+                    "best_chromosome": [
+                        65,
+                        15
+                    ],
+                    "best_cost": 0.019297839506172833,
+                    "best_fitness": 0.9810675165214494,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 14.360900036990643,
+                    "convergence_generation": 2,
+                    "unique_fitness_evaluations": 33,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 55,
+                    "best_chromosome": [
+                        65,
+                        15
+                    ],
+                    "best_cost": 0.019297839506172833,
+                    "best_fitness": 0.9810675165214494,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 12.662300025112927,
+                    "convergence_generation": 2,
+                    "unique_fitness_evaluations": 28,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 77,
+                    "best_chromosome": [
+                        65,
+                        15
+                    ],
+                    "best_cost": 0.019297839506172833,
+                    "best_fitness": 0.9810675165214494,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 13.130999985150993,
+                    "convergence_generation": 6,
+                    "unique_fitness_evaluations": 29,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 100,
+                    "best_chromosome": [
+                        65,
+                        15
+                    ],
+                    "best_cost": 0.019297839506172833,
+                    "best_fitness": 0.9810675165214494,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 11.933300062082708,
+                    "convergence_generation": 2,
+                    "unique_fitness_evaluations": 26,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 123,
+                    "best_chromosome": [
+                        65,
+                        15
+                    ],
+                    "best_cost": 0.019297839506172833,
+                    "best_fitness": 0.9810675165214494,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 13.093800051137805,
+                    "convergence_generation": 1,
+                    "unique_fitness_evaluations": 29,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 2026,
+                    "best_chromosome": [
+                        65,
+                        15
+                    ],
+                    "best_cost": 0.019297839506172833,
+                    "best_fitness": 0.9810675165214494,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 10.49120002426207,
+                    "convergence_generation": 0,
+                    "unique_fitness_evaluations": 22,
+                    "constraints_passed": true
+                }
+            ]
+        },
+        {
+            "scenario": "East-West Only",
+            "north_south_demand": 0,
+            "east_west_demand": 60,
+            "reference": {
+                "best_chromosome": [
+                    15,
+                    65
+                ],
+                "best_cost": 0.015032407407407404,
+                "best_fitness": 0.9851902192504346,
+                "execution_time_ms": 18.133700010366738,
+                "fitness_evaluations": 51
+            },
+            "summary": {
+                "total_runs": 10,
+                "exact_optimum_matches": 10,
+                "exact_success_rate": 100.0,
+                "near_optimal_matches": 10,
+                "near_optimal_success_rate": 100.0,
+                "average_optimality_gap": 0.0,
+                "maximum_optimality_gap": 0.0,
+                "undefined_gap_runs": 0,
+                "average_best_cost": 0.015032407407407404,
+                "cost_standard_deviation": 0.0,
+                "average_ga_time_ms": 12.003439967520535,
+                "reference_time_ms": 18.133700010366738,
+                "average_convergence_generation": 2.3,
+                "maximum_convergence_generation": 6,
+                "average_unique_evaluations": 25.8,
+                "evaluation_reduction_percentage": 49.411764705882355,
+                "constraint_violations": 0,
+                "reproducible": true
+            },
+            "runs": [
+                {
+                    "seed": 1,
+                    "best_chromosome": [
+                        15,
+                        65
+                    ],
+                    "best_cost": 0.015032407407407404,
+                    "best_fitness": 0.9851902192504346,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 11.827899958007038,
+                    "convergence_generation": 1,
+                    "unique_fitness_evaluations": 26,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 7,
+                    "best_chromosome": [
+                        15,
+                        65
+                    ],
+                    "best_cost": 0.015032407407407404,
+                    "best_fitness": 0.9851902192504346,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 11.52529998216778,
+                    "convergence_generation": 2,
+                    "unique_fitness_evaluations": 24,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 13,
+                    "best_chromosome": [
+                        15,
+                        65
+                    ],
+                    "best_cost": 0.015032407407407404,
+                    "best_fitness": 0.9851902192504346,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 11.071099899709225,
+                    "convergence_generation": 3,
+                    "unique_fitness_evaluations": 24,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 21,
+                    "best_chromosome": [
+                        15,
+                        65
+                    ],
+                    "best_cost": 0.015032407407407404,
+                    "best_fitness": 0.9851902192504346,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 11.38309994712472,
+                    "convergence_generation": 0,
+                    "unique_fitness_evaluations": 24,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 42,
+                    "best_chromosome": [
+                        15,
+                        65
+                    ],
+                    "best_cost": 0.015032407407407404,
+                    "best_fitness": 0.9851902192504346,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 10.617599938996136,
+                    "convergence_generation": 2,
+                    "unique_fitness_evaluations": 21,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 55,
+                    "best_chromosome": [
+                        15,
+                        65
+                    ],
+                    "best_cost": 0.015032407407407404,
+                    "best_fitness": 0.9851902192504346,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 13.845699955709279,
+                    "convergence_generation": 6,
+                    "unique_fitness_evaluations": 30,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 77,
+                    "best_chromosome": [
+                        15,
+                        65
+                    ],
+                    "best_cost": 0.015032407407407404,
+                    "best_fitness": 0.9851902192504346,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 12.362799956463277,
+                    "convergence_generation": 0,
+                    "unique_fitness_evaluations": 27,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 100,
+                    "best_chromosome": [
+                        15,
+                        65
+                    ],
+                    "best_cost": 0.015032407407407404,
+                    "best_fitness": 0.9851902192504346,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 13.431799947284162,
+                    "convergence_generation": 3,
+                    "unique_fitness_evaluations": 30,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 123,
+                    "best_chromosome": [
+                        15,
+                        65
+                    ],
+                    "best_cost": 0.015032407407407404,
+                    "best_fitness": 0.9851902192504346,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 9.779100073501468,
+                    "convergence_generation": 2,
+                    "unique_fitness_evaluations": 20,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 2026,
+                    "best_chromosome": [
+                        15,
+                        65
+                    ],
+                    "best_cost": 0.015032407407407404,
+                    "best_fitness": 0.9851902192504346,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 14.190000016242266,
+                    "convergence_generation": 4,
+                    "unique_fitness_evaluations": 32,
+                    "constraints_passed": true
+                }
+            ]
+        },
+        {
+            "scenario": "High Balanced Traffic",
+            "north_south_demand": 45,
+            "east_west_demand": 45,
+            "reference": {
+                "best_chromosome": [
+                    38,
+                    42
+                ],
+                "best_cost": 0.10308549382716048,
+                "best_fitness": 0.9065480469065866,
+                "execution_time_ms": 17.924900050275028,
+                "fitness_evaluations": 51
+            },
+            "summary": {
+                "total_runs": 10,
+                "exact_optimum_matches": 10,
+                "exact_success_rate": 100.0,
+                "near_optimal_matches": 10,
+                "near_optimal_success_rate": 100.0,
+                "average_optimality_gap": 0.0,
+                "maximum_optimality_gap": 0.0,
+                "undefined_gap_runs": 0,
+                "average_best_cost": 0.10308549382716048,
+                "cost_standard_deviation": 0.0,
+                "average_ga_time_ms": 12.628159997984767,
+                "reference_time_ms": 17.924900050275028,
+                "average_convergence_generation": 1.6,
+                "maximum_convergence_generation": 3,
+                "average_unique_evaluations": 27,
+                "evaluation_reduction_percentage": 47.05882352941176,
+                "constraint_violations": 0,
+                "reproducible": true
+            },
+            "runs": [
+                {
+                    "seed": 1,
+                    "best_chromosome": [
+                        38,
+                        42
+                    ],
+                    "best_cost": 0.10308549382716048,
+                    "best_fitness": 0.9065480469065866,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 13.790299999527633,
+                    "convergence_generation": 3,
+                    "unique_fitness_evaluations": 29,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 7,
+                    "best_chromosome": [
+                        38,
+                        42
+                    ],
+                    "best_cost": 0.10308549382716048,
+                    "best_fitness": 0.9065480469065866,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 11.961199925281107,
+                    "convergence_generation": 0,
+                    "unique_fitness_evaluations": 26,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 13,
+                    "best_chromosome": [
+                        38,
+                        42
+                    ],
+                    "best_cost": 0.10308549382716048,
+                    "best_fitness": 0.9065480469065866,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 13.107399921864271,
+                    "convergence_generation": 3,
+                    "unique_fitness_evaluations": 29,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 21,
+                    "best_chromosome": [
+                        38,
+                        42
+                    ],
+                    "best_cost": 0.10308549382716048,
+                    "best_fitness": 0.9065480469065866,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 11.865000007674098,
+                    "convergence_generation": 0,
+                    "unique_fitness_evaluations": 25,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 42,
+                    "best_chromosome": [
+                        38,
+                        42
+                    ],
+                    "best_cost": 0.10308549382716048,
+                    "best_fitness": 0.9065480469065866,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 14.068100019358099,
+                    "convergence_generation": 2,
+                    "unique_fitness_evaluations": 31,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 55,
+                    "best_chromosome": [
+                        38,
+                        42
+                    ],
+                    "best_cost": 0.10308549382716048,
+                    "best_fitness": 0.9065480469065866,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 11.136300046928227,
+                    "convergence_generation": 1,
+                    "unique_fitness_evaluations": 23,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 77,
+                    "best_chromosome": [
+                        38,
+                        42
+                    ],
+                    "best_cost": 0.10308549382716048,
+                    "best_fitness": 0.9065480469065866,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 12.994100106880069,
+                    "convergence_generation": 2,
+                    "unique_fitness_evaluations": 28,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 100,
+                    "best_chromosome": [
+                        38,
+                        42
+                    ],
+                    "best_cost": 0.10308549382716048,
+                    "best_fitness": 0.9065480469065866,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 11.840400053188205,
+                    "convergence_generation": 1,
+                    "unique_fitness_evaluations": 25,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 123,
+                    "best_chromosome": [
+                        38,
+                        42
+                    ],
+                    "best_cost": 0.10308549382716048,
+                    "best_fitness": 0.9065480469065866,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 11.613999959081411,
+                    "convergence_generation": 1,
+                    "unique_fitness_evaluations": 24,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 2026,
+                    "best_chromosome": [
+                        38,
+                        42
+                    ],
+                    "best_cost": 0.10308549382716048,
+                    "best_fitness": 0.9065480469065866,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 13.90479994006455,
+                    "convergence_generation": 3,
+                    "unique_fitness_evaluations": 30,
+                    "constraints_passed": true
+                }
+            ]
+        },
+        {
+            "scenario": "Oversaturated Traffic",
+            "north_south_demand": 100,
+            "east_west_demand": 30,
+            "reference": {
+                "best_chromosome": [
+                    65,
+                    15
+                ],
+                "best_cost": 0.287179487179486,
+                "best_fitness": 0.7768924302788852,
+                "execution_time_ms": 18.659999943338335,
+                "fitness_evaluations": 51
+            },
+            "summary": {
+                "total_runs": 10,
+                "exact_optimum_matches": 10,
+                "exact_success_rate": 100.0,
+                "near_optimal_matches": 10,
+                "near_optimal_success_rate": 100.0,
+                "average_optimality_gap": 0.0,
+                "maximum_optimality_gap": 0.0,
+                "undefined_gap_runs": 0,
+                "average_best_cost": 0.287179487179486,
+                "cost_standard_deviation": 0.0,
+                "average_ga_time_ms": 13.034260005224496,
+                "reference_time_ms": 18.659999943338335,
+                "average_convergence_generation": 2.4,
+                "maximum_convergence_generation": 8,
+                "average_unique_evaluations": 28.1,
+                "evaluation_reduction_percentage": 44.90196078431372,
+                "constraint_violations": 0,
+                "reproducible": true
+            },
+            "runs": [
+                {
+                    "seed": 1,
+                    "best_chromosome": [
+                        65,
+                        15
+                    ],
+                    "best_cost": 0.287179487179486,
+                    "best_fitness": 0.7768924302788852,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 11.990900035016239,
+                    "convergence_generation": 0,
+                    "unique_fitness_evaluations": 26,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 7,
+                    "best_chromosome": [
+                        65,
+                        15
+                    ],
+                    "best_cost": 0.287179487179486,
+                    "best_fitness": 0.7768924302788852,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 16.189999994821846,
+                    "convergence_generation": 8,
+                    "unique_fitness_evaluations": 37,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 13,
+                    "best_chromosome": [
+                        65,
+                        15
+                    ],
+                    "best_cost": 0.287179487179486,
+                    "best_fitness": 0.7768924302788852,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 12.428099988028407,
+                    "convergence_generation": 3,
+                    "unique_fitness_evaluations": 26,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 21,
+                    "best_chromosome": [
+                        65,
+                        15
+                    ],
+                    "best_cost": 0.287179487179486,
+                    "best_fitness": 0.7768924302788852,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 12.394199962727726,
+                    "convergence_generation": 0,
+                    "unique_fitness_evaluations": 25,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 42,
+                    "best_chromosome": [
+                        65,
+                        15
+                    ],
+                    "best_cost": 0.287179487179486,
+                    "best_fitness": 0.7768924302788852,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 15.124700032174587,
+                    "convergence_generation": 2,
+                    "unique_fitness_evaluations": 33,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 55,
+                    "best_chromosome": [
+                        65,
+                        15
+                    ],
+                    "best_cost": 0.287179487179486,
+                    "best_fitness": 0.7768924302788852,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 12.581299990415573,
+                    "convergence_generation": 2,
+                    "unique_fitness_evaluations": 28,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 77,
+                    "best_chromosome": [
+                        65,
+                        15
+                    ],
+                    "best_cost": 0.287179487179486,
+                    "best_fitness": 0.7768924302788852,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 13.525000074878335,
+                    "convergence_generation": 6,
+                    "unique_fitness_evaluations": 29,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 100,
+                    "best_chromosome": [
+                        65,
+                        15
+                    ],
+                    "best_cost": 0.287179487179486,
+                    "best_fitness": 0.7768924302788852,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 12.347600073553622,
+                    "convergence_generation": 2,
+                    "unique_fitness_evaluations": 26,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 123,
+                    "best_chromosome": [
+                        65,
+                        15
+                    ],
+                    "best_cost": 0.287179487179486,
+                    "best_fitness": 0.7768924302788852,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 13.033199938945472,
+                    "convergence_generation": 1,
+                    "unique_fitness_evaluations": 29,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 2026,
+                    "best_chromosome": [
+                        65,
+                        15
+                    ],
+                    "best_cost": 0.287179487179486,
+                    "best_fitness": 0.7768924302788852,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 10.727599961683154,
+                    "convergence_generation": 0,
+                    "unique_fitness_evaluations": 22,
+                    "constraints_passed": true
+                }
+            ]
+        },
+        {
+            "scenario": "Extreme Traffic",
+            "north_south_demand": 150,
+            "east_west_demand": 100,
+            "reference": {
+                "best_chromosome": [
+                    65,
+                    15
+                ],
+                "best_cost": 0.509466666666661,
+                "best_fitness": 0.662485646144336,
+                "execution_time_ms": 18.831799970939755,
+                "fitness_evaluations": 51
+            },
+            "summary": {
+                "total_runs": 10,
+                "exact_optimum_matches": 10,
+                "exact_success_rate": 100.0,
+                "near_optimal_matches": 10,
+                "near_optimal_success_rate": 100.0,
+                "average_optimality_gap": 0.0,
+                "maximum_optimality_gap": 0.0,
+                "undefined_gap_runs": 0,
+                "average_best_cost": 0.509466666666661,
+                "cost_standard_deviation": 0.0,
+                "average_ga_time_ms": 13.175139983650297,
+                "reference_time_ms": 18.831799970939755,
+                "average_convergence_generation": 2.4,
+                "maximum_convergence_generation": 8,
+                "average_unique_evaluations": 28.1,
+                "evaluation_reduction_percentage": 44.90196078431372,
+                "constraint_violations": 0,
+                "reproducible": true
+            },
+            "runs": [
+                {
+                    "seed": 1,
+                    "best_chromosome": [
+                        65,
+                        15
+                    ],
+                    "best_cost": 0.509466666666661,
+                    "best_fitness": 0.662485646144336,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 11.926000006496906,
+                    "convergence_generation": 0,
+                    "unique_fitness_evaluations": 26,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 7,
+                    "best_chromosome": [
+                        65,
+                        15
+                    ],
+                    "best_cost": 0.509466666666661,
+                    "best_fitness": 0.662485646144336,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 16.213899943977594,
+                    "convergence_generation": 8,
+                    "unique_fitness_evaluations": 37,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 13,
+                    "best_chromosome": [
+                        65,
+                        15
+                    ],
+                    "best_cost": 0.509466666666661,
+                    "best_fitness": 0.662485646144336,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 11.999199981801212,
+                    "convergence_generation": 3,
+                    "unique_fitness_evaluations": 26,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 21,
+                    "best_chromosome": [
+                        65,
+                        15
+                    ],
+                    "best_cost": 0.509466666666661,
+                    "best_fitness": 0.662485646144336,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 12.068799929693341,
+                    "convergence_generation": 0,
+                    "unique_fitness_evaluations": 25,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 42,
+                    "best_chromosome": [
+                        65,
+                        15
+                    ],
+                    "best_cost": 0.509466666666661,
+                    "best_fitness": 0.662485646144336,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 14.720099978148937,
+                    "convergence_generation": 2,
+                    "unique_fitness_evaluations": 33,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 55,
+                    "best_chromosome": [
+                        65,
+                        15
+                    ],
+                    "best_cost": 0.509466666666661,
+                    "best_fitness": 0.662485646144336,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 13.19359999615699,
+                    "convergence_generation": 2,
+                    "unique_fitness_evaluations": 28,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 77,
+                    "best_chromosome": [
+                        65,
+                        15
+                    ],
+                    "best_cost": 0.509466666666661,
+                    "best_fitness": 0.662485646144336,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 13.648099964484572,
+                    "convergence_generation": 6,
+                    "unique_fitness_evaluations": 29,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 100,
+                    "best_chromosome": [
+                        65,
+                        15
+                    ],
+                    "best_cost": 0.509466666666661,
+                    "best_fitness": 0.662485646144336,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 13.082200079225004,
+                    "convergence_generation": 2,
+                    "unique_fitness_evaluations": 26,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 123,
+                    "best_chromosome": [
+                        65,
+                        15
+                    ],
+                    "best_cost": 0.509466666666661,
+                    "best_fitness": 0.662485646144336,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 14.275599969550967,
+                    "convergence_generation": 1,
+                    "unique_fitness_evaluations": 29,
+                    "constraints_passed": true
+                },
+                {
+                    "seed": 2026,
+                    "best_chromosome": [
+                        65,
+                        15
+                    ],
+                    "best_cost": 0.509466666666661,
+                    "best_fitness": 0.662485646144336,
+                    "optimality_gap_percentage": 0.0,
+                    "exact_optimum_matched": true,
+                    "near_optimal": true,
+                    "execution_time_ms": 10.623899986967444,
+                    "convergence_generation": 0,
+                    "unique_fitness_evaluations": 22,
+                    "constraints_passed": true
+                }
+            ]
+        }
+    ],
+    "warning": "Validation uses simulated traffic demand. Execution times depend on hardware and system load. Results are not measured SUMO or real-world traffic performance."
+}
